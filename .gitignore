@@ -1,0 +1,42 @@
+# Pastas de Build e CMake
+build/
+out/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+install_manifest.txt
+compile_commands.json
+CTestTestfile.cmake
+_deps/
+
+# VS Code (ignora configurações locais, mantendo apenas extensões recomendadas)
+.vscode/*
+!.vscode/extensions.json
+.history/
+
+# Arquivos compilados e executáveis (C/C++)
+*.o
+*.obj
+*.ko
+*.elf
+*.ilk
+*.map
+*.exp
+*.gch
+*.pch
+*.lib
+*.a
+*.la
+*.lo
+*.dll
+*.so
+*.so.*
+*.dylib
+*.exe
+*.out
+*.app
+*.pdb
+
+# Arquivos de sistema operacional
+.DS_Store
+Thumbs.db
