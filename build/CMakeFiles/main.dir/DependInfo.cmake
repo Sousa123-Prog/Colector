@@ -10,6 +10,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "/home/gabriel/Documents/c++ projects/SFML projects/Colector/src/game.cpp" "CMakeFiles/main.dir/src/game.cpp.o" "gcc" "CMakeFiles/main.dir/src/game.cpp.o.d"
   "/home/gabriel/Documents/c++ projects/SFML projects/Colector/src/main.cpp" "CMakeFiles/main.dir/src/main.cpp.o" "gcc" "CMakeFiles/main.dir/src/main.cpp.o.d"
+  "/home/gabriel/Documents/c++ projects/SFML projects/Colector/src/player.cpp" "CMakeFiles/main.dir/src/player.cpp.o" "gcc" "CMakeFiles/main.dir/src/player.cpp.o.d"
   )
 
 # Targets to which this target links which contain Fortran sources.

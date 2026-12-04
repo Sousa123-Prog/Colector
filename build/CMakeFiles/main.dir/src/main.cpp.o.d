@@ -357,4 +357,5 @@ CMakeFiles/main.dir/src/main.cpp.o: \
   /home/gabriel/Documents/c++\ projects/SFML\ projects/Colector/build/_deps/sfml-src/include/SFML/System/MemoryInputStream.hpp \
   /home/gabriel/Documents/c++\ projects/SFML\ projects/Colector/build/_deps/sfml-src/include/SFML/System/Sleep.hpp \
   /home/gabriel/Documents/c++\ projects/SFML\ projects/Colector/build/_deps/sfml-src/include/SFML/System/TimeoutWithPredicate.hpp \
-  /home/gabriel/Documents/c++\ projects/SFML\ projects/Colector/build/_deps/sfml-src/include/SFML/System/Version.hpp
+  /home/gabriel/Documents/c++\ projects/SFML\ projects/Colector/build/_deps/sfml-src/include/SFML/System/Version.hpp \
+  /home/gabriel/Documents/c++\ projects/SFML\ projects/Colector/include/player.hpp
