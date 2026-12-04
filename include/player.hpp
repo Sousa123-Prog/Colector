@@ -1,0 +1,13 @@
+#pragma once
+
+#include <SFML/Graphics/RectangleShape.hpp>
+#include <SFML/Graphics/RenderWindow.hpp>
+
+class Player {
+public:
+    Player();
+    void draw(sf::RenderWindow& window);
+    void update(const float& deltaTime, sf::Vector2f &direction, const float speed);
+private:
+    sf::RectangleShape player;
+};

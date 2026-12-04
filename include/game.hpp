@@ -1,5 +1,6 @@
 #pragma once
 #include <SFML/Graphics.hpp>
+#include <player.hpp>
 
 class Game {
 public:
@@ -7,4 +8,5 @@ public:
     void run();
 private:
     sf::RenderWindow window;
+    Player player;
 };

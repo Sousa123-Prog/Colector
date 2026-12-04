@@ -12,6 +12,12 @@
   "output": "CMakeFiles/main.dir/src/game.cpp.o"
 },
 {
+  "directory": "/home/gabriel/Documents/c++ projects/SFML projects/Colector/build",
+  "command": "/usr/bin/clang++ -DSFML_STATIC -I\"/home/gabriel/Documents/c++ projects/SFML projects/Colector/include\" -isystem \"/home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/include\" -g -o CMakeFiles/main.dir/src/player.cpp.o -c \"/home/gabriel/Documents/c++ projects/SFML projects/Colector/src/player.cpp\"",
+  "file": "/home/gabriel/Documents/c++ projects/SFML projects/Colector/src/player.cpp",
+  "output": "CMakeFiles/main.dir/src/player.cpp.o"
+},
+{
   "directory": "/home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-build/src/SFML/System",
   "command": "/usr/bin/clang++ -DSFML_STATIC -I\"/home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/include\" -I\"/home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/src\" -isystem \"/home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/extlibs/headers/cpp-unicodelib\" -g -fvisibility=hidden -fvisibility-inlines-hidden -Wall -Wextra -Wshadow -Wnon-virtual-dtor -Wcast-align -Wunused -Woverloaded-virtual -Wconversion -Wsign-conversion -Wdouble-promotion -Wformat=2 -Wimplicit-fallthrough -Wsuggest-override -Wnull-dereference -Wold-style-cast -Wpedantic -Wno-unknown-warning-option -o CMakeFiles/sfml-system.dir/Clock.cpp.o -c \"/home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/src/SFML/System/Clock.cpp\"",
   "file": "/home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/src/SFML/System/Clock.cpp",
