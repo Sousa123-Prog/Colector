@@ -3,6 +3,7 @@
 #include <SFML/Graphics/RenderWindow.hpp>
 #include <SFML/System/Vector2.hpp>
 #include <SFML/Window/Keyboard.hpp>
+#include <algorithm>
 
 Player::Player() : player({30.f, 30.f}) {
     player.setFillColor(sf::Color::Red);
@@ -13,8 +14,11 @@ void Player::draw(sf::RenderWindow& window) {
     window.draw(player);
 }
 
-void Player::update(const float &deltaTime, sf::Vector2f &direction, const float speed) {
+void Player::update(const float &deltaTime, sf::Vector2f &direction, const float speed, sf::RenderWindow &window) {
     direction = sf::Vector2f(0, 0);
+    sf::Vector2f pSize = player.getSize();
+    sf::Vector2u wSize = window.getSize();
+
     if(sf::Keyboard::isKeyPressed(sf::Keyboard::Key::W)) {
         direction.y -= 1;
     }
@@ -32,6 +36,13 @@ void Player::update(const float &deltaTime, sf::Vector2f &direction, const float
         direction = direction.normalized();
     }
 
-    player.move(direction * speed * deltaTime);
 
+    player.move(direction * speed * deltaTime);
+    sf::Vector2f pPosition = player.getPosition();
+
+    float maxX = wSize.x - pSize.x;
+    float maxY = wSize.y - pSize.y;
+    pPosition.x = std::clamp(pPosition.x, 0.f, maxX);
+    pPosition.y = std::clamp(pPosition.y, 0.f, maxY);
+    player.setPosition(pPosition);
 }

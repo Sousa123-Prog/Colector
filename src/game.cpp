@@ -34,8 +34,11 @@ void Game::run() {
         const float deltaTime = clock.restart().asSeconds();
 
         moneyLabel.setString("Pontos: " + std::to_string(money));
-        player.update(deltaTime, direction, speed);
+        player.update(deltaTime, direction, speed, window);
         coin1.coletar(player.player, coin1.coin, money);
+        if (money == 100) {
+            window.close();
+        }
 
         window.clear(sf::Color::Black);
 
