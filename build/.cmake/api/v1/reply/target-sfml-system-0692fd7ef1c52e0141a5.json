@@ -3,7 +3,7 @@
 	"artifacts" : 
 	[
 		{
-			"path" : "_deps/sfml-build/lib/libsfml-system-s-d.a"
+			"path" : "_deps/sfml-build/lib/libsfml-system.a"
 		}
 	],
 	"backtrace" : 2,
@@ -92,7 +92,7 @@
 			"compileCommandFragments" : 
 			[
 				{
-					"fragment" : "-g -fvisibility=hidden -fvisibility-inlines-hidden"
+					"fragment" : "-fvisibility=hidden -fvisibility-inlines-hidden"
 				},
 				{
 					"backtrace" : 5,
@@ -222,7 +222,7 @@
 		}
 	},
 	"name" : "sfml-system",
-	"nameOnDisk" : "libsfml-system-s-d.a",
+	"nameOnDisk" : "libsfml-system.a",
 	"paths" : 
 	{
 		"build" : "_deps/sfml-build/src/SFML/System",

@@ -1,16 +1,26 @@
 #include "game.hpp"
+#include <SFML/Graphics/Font.hpp>
 #include <optional>
+#include <string>
 
-Game::Game() : window(sf::VideoMode({1280, 720}), "Colector") {
-    window.setFramerateLimit(60);
+Game::Game()
+    : window(sf::VideoMode({800, 600}), "Colector"),
+      font("/home/gabriel/Documents/c++ projects/SFML projects/Colector/fonts/Roboto.ttf"),
+      moneyLabel(font),
+      money(0)
+{
+    moneyLabel.setCharacterSize(30);
+    moneyLabel.setFillColor(sf::Color::White);
+    moneyLabel.setPosition({50, 50});
 }
 
 void Game::run() {
     sf::Clock clock;
     sf::Vector2f direction;
     const float speed = 200;
-    while(window.isOpen()) {
-        while (const std::optional event = window.pollEvent()) {
+    coin1.spawn();
+
+    while(window.isOpen()) {        while (const std::optional event = window.pollEvent()) {
             if (event->is<sf::Event::Closed>()) {
                 window.close();
             }
@@ -23,11 +33,15 @@ void Game::run() {
 
         const float deltaTime = clock.restart().asSeconds();
 
+        moneyLabel.setString("Pontos: " + std::to_string(money));
         player.update(deltaTime, direction, speed);
+        coin1.coletar(player.player, coin1.coin, money);
 
         window.clear(sf::Color::Black);
 
         player.draw(window);
+        coin1.draw(window);
+        window.draw(moneyLabel);
 
         window.display();
 

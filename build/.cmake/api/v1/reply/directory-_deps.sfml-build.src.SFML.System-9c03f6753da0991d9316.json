@@ -9,7 +9,7 @@
 		"files" : 
 		[
 			"build/_deps/sfml-src/cmake/Macros.cmake",
-			"build/_deps/sfml-src/src/SFML/Window/CMakeLists.txt"
+			"build/_deps/sfml-src/src/SFML/System/CMakeLists.txt"
 		],
 		"nodes" : 
 		[
@@ -19,7 +19,7 @@
 			{
 				"command" : 1,
 				"file" : 1,
-				"line" : 271,
+				"line" : 74,
 				"parent" : 0
 			},
 			{
@@ -50,10 +50,10 @@
 			"destination" : "lib",
 			"paths" : 
 			[
-				"_deps/sfml-build/lib/libsfml-window-s-d.a"
+				"_deps/sfml-build/lib/libsfml-system.a"
 			],
-			"targetId" : "sfml-window::@5730451e331e3690ae65",
-			"targetIndex" : 34,
+			"targetId" : "sfml-system::@8cb1db2982443611e568",
+			"targetIndex" : 33,
 			"type" : "target"
 		},
 		{
@@ -62,7 +62,7 @@
 			"destination" : "lib/pkgconfig",
 			"paths" : 
 			[
-				"build/_deps/sfml-build/src/SFML/Window/tools/pkg-config/sfml-window.pc"
+				"build/_deps/sfml-build/src/SFML/System/tools/pkg-config/sfml-system.pc"
 			],
 			"type" : "file"
 		},
@@ -72,14 +72,14 @@
 			"destination" : "lib/cmake/SFML",
 			"paths" : 
 			[
-				"build/_deps/sfml-build/src/SFML/Window/SFMLWindowDependencies.cmake"
+				"build/_deps/sfml-build/src/SFML/System/SFMLSystemDependencies.cmake"
 			],
 			"type" : "file"
 		}
 	],
 	"paths" : 
 	{
-		"build" : "_deps/sfml-build/src/SFML/Window",
-		"source" : "build/_deps/sfml-src/src/SFML/Window"
+		"build" : "_deps/sfml-build/src/SFML/System",
+		"source" : "build/_deps/sfml-src/src/SFML/System"
 	}
 }

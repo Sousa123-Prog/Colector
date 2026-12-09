@@ -3,7 +3,7 @@
 	"artifacts" : 
 	[
 		{
-			"path" : "_deps/sfml-build/lib/libsfml-network-s-d.a"
+			"path" : "_deps/sfml-build/lib/libsfml-network.a"
 		}
 	],
 	"backtrace" : 2,
@@ -93,7 +93,7 @@
 			"compileCommandFragments" : 
 			[
 				{
-					"fragment" : "-g -fvisibility=hidden -fvisibility-inlines-hidden"
+					"fragment" : "-fvisibility=hidden -fvisibility-inlines-hidden"
 				},
 				{
 					"backtrace" : 6,
@@ -228,7 +228,7 @@
 		}
 	},
 	"name" : "sfml-network",
-	"nameOnDisk" : "libsfml-network-s-d.a",
+	"nameOnDisk" : "libsfml-network.a",
 	"paths" : 
 	{
 		"build" : "_deps/sfml-build/src/SFML/Network",

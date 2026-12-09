@@ -8,6 +8,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
+  "/home/gabriel/Documents/c++ projects/SFML projects/Colector/src/coin.cpp" "CMakeFiles/main.dir/src/coin.cpp.o" "gcc" "CMakeFiles/main.dir/src/coin.cpp.o.d"
   "/home/gabriel/Documents/c++ projects/SFML projects/Colector/src/game.cpp" "CMakeFiles/main.dir/src/game.cpp.o" "gcc" "CMakeFiles/main.dir/src/game.cpp.o.d"
   "/home/gabriel/Documents/c++ projects/SFML projects/Colector/src/main.cpp" "CMakeFiles/main.dir/src/main.cpp.o" "gcc" "CMakeFiles/main.dir/src/main.cpp.o.d"
   "/home/gabriel/Documents/c++ projects/SFML projects/Colector/src/player.cpp" "CMakeFiles/main.dir/src/player.cpp.o" "gcc" "CMakeFiles/main.dir/src/player.cpp.o.d"

@@ -6,5 +6,5 @@ CXX_DEFINES = -DFLAC__NO_DLL -DMA_NO_ENCODING -DMA_NO_FLAC -DMA_NO_GENERATION -D
 
 CXX_INCLUDES = -I"/home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/src" -isystem "/home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/include" -isystem "/home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/extlibs/headers/miniaudio" -isystem "/home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/extlibs/headers/dr_mp3"
 
-CXX_FLAGS = -g -fvisibility=hidden -fvisibility-inlines-hidden -Wall -Wextra -Wshadow -Wnon-virtual-dtor -Wcast-align -Wunused -Woverloaded-virtual -Wconversion -Wsign-conversion -Wdouble-promotion -Wformat=2 -Wimplicit-fallthrough -Wsuggest-override -Wnull-dereference -Wold-style-cast -Wpedantic -Wno-unknown-warning-option
+CXX_FLAGS = -fvisibility=hidden -fvisibility-inlines-hidden -Wall -Wextra -Wshadow -Wnon-virtual-dtor -Wcast-align -Wunused -Woverloaded-virtual -Wconversion -Wsign-conversion -Wdouble-promotion -Wformat=2 -Wimplicit-fallthrough -Wsuggest-override -Wnull-dereference -Wold-style-cast -Wpedantic -Wno-unknown-warning-option
 

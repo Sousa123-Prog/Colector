@@ -143,22 +143,12 @@ _deps/sheenbidi-build/CMakeFiles/SheenBidi.dir/Source/SheenBidi.c.o: _deps/sheen
   /usr/include/x86_64-linux-gnu/sys/cdefs.h \
   /usr/include/x86_64-linux-gnu/sys/select.h \
   /usr/include/x86_64-linux-gnu/sys/types.h \
-  /usr/lib/llvm-18/lib/clang/18/include/__stddef_max_align_t.h \
-  /usr/lib/llvm-18/lib/clang/18/include/__stddef_null.h \
-  /usr/lib/llvm-18/lib/clang/18/include/__stddef_offsetof.h \
-  /usr/lib/llvm-18/lib/clang/18/include/__stddef_ptrdiff_t.h \
-  /usr/lib/llvm-18/lib/clang/18/include/__stddef_size_t.h \
-  /usr/lib/llvm-18/lib/clang/18/include/__stddef_wchar_t.h \
-  /usr/lib/llvm-18/lib/clang/18/include/stdatomic.h \
-  /usr/lib/llvm-18/lib/clang/18/include/stddef.h \
-  /usr/lib/llvm-18/lib/clang/18/include/stdint.h
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdatomic.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdint.h
 
 
-/usr/lib/llvm-18/lib/clang/18/include/stdatomic.h:
-
-/usr/lib/llvm-18/lib/clang/18/include/__stddef_size_t.h:
-
-/usr/lib/llvm-18/lib/clang/18/include/__stddef_null.h:
+/usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h:
 
 /usr/include/x86_64-linux-gnu/sys/types.h:
 
@@ -226,8 +216,6 @@ _deps/sheenbidi-src/Source/API/SBCodepoint.c:
 
 _deps/sheenbidi-src/Source/Data/PairingLookup.h:
 
-/usr/lib/llvm-18/lib/clang/18/include/__stddef_ptrdiff_t.h:
-
 _deps/sheenbidi-src/Source/API/SBAttributeRegistry.c:
 
 _deps/sheenbidi-src/Source/API/SBCodepoint.h:
@@ -256,8 +244,6 @@ _deps/sheenbidi-src/Headers/SheenBidi/SBAttributeRegistry.h:
 
 _deps/sheenbidi-src/Source/UBA/BracketQueue.h:
 
-/usr/lib/llvm-18/lib/clang/18/include/__stddef_offsetof.h:
-
 /usr/include/features-time64.h:
 
 _deps/sheenbidi-src/Source/UBA/LevelRun.h:
@@ -282,8 +268,6 @@ _deps/sheenbidi-src/Headers/SheenBidi/SBCodepoint.h:
 
 /usr/include/string.h:
 
-/usr/lib/llvm-18/lib/clang/18/include/stddef.h:
-
 /usr/include/x86_64-linux-gnu/gnu/stubs.h:
 
 /usr/include/x86_64-linux-gnu/bits/endian.h:
@@ -295,8 +279,6 @@ _deps/sheenbidi-src/Source/API/SBParagraph.h:
 _deps/sheenbidi-src/Headers/SheenBidi/SBAlgorithm.h:
 
 _deps/sheenbidi-src/Headers/SheenBidi/SBCodepointSequence.h:
-
-/usr/lib/llvm-18/lib/clang/18/include/stdint.h:
 
 _deps/sheenbidi-src/Headers/SheenBidi/SBAllocator.h:
 
@@ -370,8 +352,6 @@ _deps/sheenbidi-src/Source/Core/ThreadFence.h:
 
 _deps/sheenbidi-src/Source/Core/ThreadLocalStorage.h:
 
-/usr/lib/llvm-18/lib/clang/18/include/__stddef_wchar_t.h:
-
 _deps/sheenbidi-src/Source/Data/BidiTypeLookup.c:
 
 /usr/include/x86_64-linux-gnu/bits/wordsize.h:
@@ -385,6 +365,8 @@ _deps/sheenbidi-src/Source/Data/BidiTypeLookup.h:
 _deps/sheenbidi-src/Source/Data/GeneralCategoryLookup.h:
 
 _deps/sheenbidi-src/Source/UBA/StatusStack.c:
+
+/usr/lib/gcc/x86_64-linux-gnu/13/include/stdint.h:
 
 _deps/sheenbidi-src/Source/UBA/StatusStack.h:
 
@@ -402,8 +384,6 @@ _deps/sheenbidi-src/Headers/SheenBidi/SBConfig.h:
 
 _deps/sheenbidi-src/Source/UBA/BracketType.h:
 
-/usr/lib/llvm-18/lib/clang/18/include/__stddef_max_align_t.h:
-
 _deps/sheenbidi-src/Source/UBA/IsolatingRun.c:
 
 /usr/include/x86_64-linux-gnu/bits/types/locale_t.h:
@@ -411,6 +391,8 @@ _deps/sheenbidi-src/Source/UBA/IsolatingRun.c:
 _deps/sheenbidi-src/Source/UBA/RunExtrema.h:
 
 _deps/sheenbidi-src/Source/UBA/RunKind.h:
+
+/usr/lib/gcc/x86_64-linux-gnu/13/include/stdatomic.h:
 
 /usr/include/x86_64-linux-gnu/bits/pthreadtypes.h:
 

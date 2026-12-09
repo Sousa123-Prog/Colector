@@ -50,7 +50,7 @@
 			"destination" : "lib",
 			"paths" : 
 			[
-				"_deps/sfml-build/lib/libsfml-audio-s-d.a"
+				"_deps/sfml-build/lib/libsfml-audio.a"
 			],
 			"targetId" : "sfml-audio::@a153e5727587c53fce98",
 			"targetIndex" : 30,
