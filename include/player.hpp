@@ -9,5 +9,6 @@ public:
     void draw(sf::RenderWindow& window);
     void update(const float& deltaTime, sf::Vector2f &direction, const float speed);
 private:
+    friend class Game;
     sf::RectangleShape player;
 };

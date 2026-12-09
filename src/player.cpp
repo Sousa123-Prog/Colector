@@ -14,6 +14,7 @@ void Player::draw(sf::RenderWindow& window) {
 }
 
 void Player::update(const float &deltaTime, sf::Vector2f &direction, const float speed) {
+    direction = sf::Vector2f(0, 0);
     if(sf::Keyboard::isKeyPressed(sf::Keyboard::Key::W)) {
         direction.y -= 1;
     }

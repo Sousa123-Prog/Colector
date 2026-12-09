@@ -11,7 +11,7 @@
 						1
 					],
 					"hasInstallRule" : true,
-					"jsonFile" : "directory-.-Debug-f5ebdc15457944623624.json",
+					"jsonFile" : "directory-.-f5ebdc15457944623624.json",
 					"minimumCMakeVersion" : 
 					{
 						"string" : "3.28"
@@ -30,7 +30,7 @@
 						2
 					],
 					"hasInstallRule" : true,
-					"jsonFile" : "directory-_deps.sfml-build-Debug-6d1660faaf303019d9e4.json",
+					"jsonFile" : "directory-_deps.sfml-build-6d1660faaf303019d9e4.json",
 					"minimumCMakeVersion" : 
 					{
 						"string" : "3.28"
@@ -50,7 +50,7 @@
 						8
 					],
 					"hasInstallRule" : true,
-					"jsonFile" : "directory-_deps.sfml-build.src.SFML-Debug-7b48f148230a80d8bc59.json",
+					"jsonFile" : "directory-_deps.sfml-build.src.SFML-7b48f148230a80d8bc59.json",
 					"minimumCMakeVersion" : 
 					{
 						"string" : "3.28"
@@ -62,7 +62,7 @@
 				{
 					"build" : "_deps/sfml-build/src/SFML/System",
 					"hasInstallRule" : true,
-					"jsonFile" : "directory-_deps.sfml-build.src.SFML.System-Debug-f2bffacb470b3061d7d9.json",
+					"jsonFile" : "directory-_deps.sfml-build.src.SFML.System-9c03f6753da0991d9316.json",
 					"minimumCMakeVersion" : 
 					{
 						"string" : "3.28"
@@ -78,7 +78,7 @@
 				{
 					"build" : "_deps/sfml-build/src/SFML/Window",
 					"hasInstallRule" : true,
-					"jsonFile" : "directory-_deps.sfml-build.src.SFML.Window-Debug-d36c0590081a7018296e.json",
+					"jsonFile" : "directory-_deps.sfml-build.src.SFML.Window-6369669eb3aea804dd10.json",
 					"minimumCMakeVersion" : 
 					{
 						"string" : "3.28"
@@ -94,7 +94,7 @@
 				{
 					"build" : "_deps/sfml-build/src/SFML/Network",
 					"hasInstallRule" : true,
-					"jsonFile" : "directory-_deps.sfml-build.src.SFML.Network-Debug-5826ef0020204417f76c.json",
+					"jsonFile" : "directory-_deps.sfml-build.src.SFML.Network-ba67a62820fa50174625.json",
 					"minimumCMakeVersion" : 
 					{
 						"string" : "3.28"
@@ -114,7 +114,7 @@
 						7
 					],
 					"hasInstallRule" : true,
-					"jsonFile" : "directory-_deps.sfml-build.src.SFML.Graphics-Debug-9ef288f0c60d794274b6.json",
+					"jsonFile" : "directory-_deps.sfml-build.src.SFML.Graphics-7b112bcb1df04b07c022.json",
 					"minimumCMakeVersion" : 
 					{
 						"string" : "3.28"
@@ -129,7 +129,7 @@
 				},
 				{
 					"build" : "_deps/sheenbidi-build",
-					"jsonFile" : "directory-_deps.sheenbidi-build-Debug-1da96d65ffdea1b4ffed.json",
+					"jsonFile" : "directory-_deps.sheenbidi-build-1da96d65ffdea1b4ffed.json",
 					"minimumCMakeVersion" : 
 					{
 						"string" : "3.16"
@@ -173,7 +173,7 @@
 				{
 					"build" : "_deps/sfml-build/src/SFML/Audio",
 					"hasInstallRule" : true,
-					"jsonFile" : "directory-_deps.sfml-build.src.SFML.Audio-Debug-edaaa3cf374a7d2b6ff6.json",
+					"jsonFile" : "directory-_deps.sfml-build.src.SFML.Audio-6c22811812a826e18283.json",
 					"minimumCMakeVersion" : 
 					{
 						"string" : "3.28"
@@ -187,7 +187,7 @@
 					]
 				}
 			],
-			"name" : "Debug",
+			"name" : "",
 			"projects" : 
 			[
 				{
@@ -277,245 +277,245 @@
 				{
 					"directoryIndex" : 7,
 					"id" : "Continuous::@abdbacd89c8133eee2b6",
-					"jsonFile" : "target-Continuous-Debug-9251adade70686607c7b.json",
+					"jsonFile" : "target-Continuous-9251adade70686607c7b.json",
 					"name" : "Continuous",
 					"projectIndex" : 2
 				},
 				{
 					"directoryIndex" : 7,
 					"id" : "ContinuousBuild::@abdbacd89c8133eee2b6",
-					"jsonFile" : "target-ContinuousBuild-Debug-a8072c121ff4c19b622c.json",
+					"jsonFile" : "target-ContinuousBuild-a8072c121ff4c19b622c.json",
 					"name" : "ContinuousBuild",
 					"projectIndex" : 2
 				},
 				{
 					"directoryIndex" : 7,
 					"id" : "ContinuousConfigure::@abdbacd89c8133eee2b6",
-					"jsonFile" : "target-ContinuousConfigure-Debug-9e172667d6a47b1ca8b9.json",
+					"jsonFile" : "target-ContinuousConfigure-9e172667d6a47b1ca8b9.json",
 					"name" : "ContinuousConfigure",
 					"projectIndex" : 2
 				},
 				{
 					"directoryIndex" : 7,
 					"id" : "ContinuousCoverage::@abdbacd89c8133eee2b6",
-					"jsonFile" : "target-ContinuousCoverage-Debug-7ddd524b6373a631c8ad.json",
+					"jsonFile" : "target-ContinuousCoverage-7ddd524b6373a631c8ad.json",
 					"name" : "ContinuousCoverage",
 					"projectIndex" : 2
 				},
 				{
 					"directoryIndex" : 7,
 					"id" : "ContinuousMemCheck::@abdbacd89c8133eee2b6",
-					"jsonFile" : "target-ContinuousMemCheck-Debug-a9dbe2a5eb4538fbf74c.json",
+					"jsonFile" : "target-ContinuousMemCheck-a9dbe2a5eb4538fbf74c.json",
 					"name" : "ContinuousMemCheck",
 					"projectIndex" : 2
 				},
 				{
 					"directoryIndex" : 7,
 					"id" : "ContinuousStart::@abdbacd89c8133eee2b6",
-					"jsonFile" : "target-ContinuousStart-Debug-1b77241f2af799b9109c.json",
+					"jsonFile" : "target-ContinuousStart-1b77241f2af799b9109c.json",
 					"name" : "ContinuousStart",
 					"projectIndex" : 2
 				},
 				{
 					"directoryIndex" : 7,
 					"id" : "ContinuousSubmit::@abdbacd89c8133eee2b6",
-					"jsonFile" : "target-ContinuousSubmit-Debug-462f1c4d8c563a3473eb.json",
+					"jsonFile" : "target-ContinuousSubmit-462f1c4d8c563a3473eb.json",
 					"name" : "ContinuousSubmit",
 					"projectIndex" : 2
 				},
 				{
 					"directoryIndex" : 7,
 					"id" : "ContinuousTest::@abdbacd89c8133eee2b6",
-					"jsonFile" : "target-ContinuousTest-Debug-9d0b657382fc1ad642dd.json",
+					"jsonFile" : "target-ContinuousTest-9d0b657382fc1ad642dd.json",
 					"name" : "ContinuousTest",
 					"projectIndex" : 2
 				},
 				{
 					"directoryIndex" : 7,
 					"id" : "ContinuousUpdate::@abdbacd89c8133eee2b6",
-					"jsonFile" : "target-ContinuousUpdate-Debug-5f884782e56a2cce649f.json",
+					"jsonFile" : "target-ContinuousUpdate-5f884782e56a2cce649f.json",
 					"name" : "ContinuousUpdate",
 					"projectIndex" : 2
 				},
 				{
 					"directoryIndex" : 7,
 					"id" : "Experimental::@abdbacd89c8133eee2b6",
-					"jsonFile" : "target-Experimental-Debug-66cb56cc6b5bc7322435.json",
+					"jsonFile" : "target-Experimental-66cb56cc6b5bc7322435.json",
 					"name" : "Experimental",
 					"projectIndex" : 2
 				},
 				{
 					"directoryIndex" : 7,
 					"id" : "ExperimentalBuild::@abdbacd89c8133eee2b6",
-					"jsonFile" : "target-ExperimentalBuild-Debug-4d954d42c125722cbf52.json",
+					"jsonFile" : "target-ExperimentalBuild-4d954d42c125722cbf52.json",
 					"name" : "ExperimentalBuild",
 					"projectIndex" : 2
 				},
 				{
 					"directoryIndex" : 7,
 					"id" : "ExperimentalConfigure::@abdbacd89c8133eee2b6",
-					"jsonFile" : "target-ExperimentalConfigure-Debug-c5e079dad0c6504e9192.json",
+					"jsonFile" : "target-ExperimentalConfigure-c5e079dad0c6504e9192.json",
 					"name" : "ExperimentalConfigure",
 					"projectIndex" : 2
 				},
 				{
 					"directoryIndex" : 7,
 					"id" : "ExperimentalCoverage::@abdbacd89c8133eee2b6",
-					"jsonFile" : "target-ExperimentalCoverage-Debug-2b80416946f0892915dd.json",
+					"jsonFile" : "target-ExperimentalCoverage-2b80416946f0892915dd.json",
 					"name" : "ExperimentalCoverage",
 					"projectIndex" : 2
 				},
 				{
 					"directoryIndex" : 7,
 					"id" : "ExperimentalMemCheck::@abdbacd89c8133eee2b6",
-					"jsonFile" : "target-ExperimentalMemCheck-Debug-a4c29cd701dff520d3c8.json",
+					"jsonFile" : "target-ExperimentalMemCheck-a4c29cd701dff520d3c8.json",
 					"name" : "ExperimentalMemCheck",
 					"projectIndex" : 2
 				},
 				{
 					"directoryIndex" : 7,
 					"id" : "ExperimentalStart::@abdbacd89c8133eee2b6",
-					"jsonFile" : "target-ExperimentalStart-Debug-c986254df126552d36f3.json",
+					"jsonFile" : "target-ExperimentalStart-c986254df126552d36f3.json",
 					"name" : "ExperimentalStart",
 					"projectIndex" : 2
 				},
 				{
 					"directoryIndex" : 7,
 					"id" : "ExperimentalSubmit::@abdbacd89c8133eee2b6",
-					"jsonFile" : "target-ExperimentalSubmit-Debug-db1a78abbc35bf250cda.json",
+					"jsonFile" : "target-ExperimentalSubmit-db1a78abbc35bf250cda.json",
 					"name" : "ExperimentalSubmit",
 					"projectIndex" : 2
 				},
 				{
 					"directoryIndex" : 7,
 					"id" : "ExperimentalTest::@abdbacd89c8133eee2b6",
-					"jsonFile" : "target-ExperimentalTest-Debug-722f8b46a7464e40e4f0.json",
+					"jsonFile" : "target-ExperimentalTest-722f8b46a7464e40e4f0.json",
 					"name" : "ExperimentalTest",
 					"projectIndex" : 2
 				},
 				{
 					"directoryIndex" : 7,
 					"id" : "ExperimentalUpdate::@abdbacd89c8133eee2b6",
-					"jsonFile" : "target-ExperimentalUpdate-Debug-b0a5eacdfe182d4309f7.json",
+					"jsonFile" : "target-ExperimentalUpdate-b0a5eacdfe182d4309f7.json",
 					"name" : "ExperimentalUpdate",
 					"projectIndex" : 2
 				},
 				{
 					"directoryIndex" : 7,
 					"id" : "Nightly::@abdbacd89c8133eee2b6",
-					"jsonFile" : "target-Nightly-Debug-f99c4a4ebab910dd816a.json",
+					"jsonFile" : "target-Nightly-f99c4a4ebab910dd816a.json",
 					"name" : "Nightly",
 					"projectIndex" : 2
 				},
 				{
 					"directoryIndex" : 7,
 					"id" : "NightlyBuild::@abdbacd89c8133eee2b6",
-					"jsonFile" : "target-NightlyBuild-Debug-9b402b220d8dceff7f78.json",
+					"jsonFile" : "target-NightlyBuild-9b402b220d8dceff7f78.json",
 					"name" : "NightlyBuild",
 					"projectIndex" : 2
 				},
 				{
 					"directoryIndex" : 7,
 					"id" : "NightlyConfigure::@abdbacd89c8133eee2b6",
-					"jsonFile" : "target-NightlyConfigure-Debug-8f9b3624d21982452a4b.json",
+					"jsonFile" : "target-NightlyConfigure-8f9b3624d21982452a4b.json",
 					"name" : "NightlyConfigure",
 					"projectIndex" : 2
 				},
 				{
 					"directoryIndex" : 7,
 					"id" : "NightlyCoverage::@abdbacd89c8133eee2b6",
-					"jsonFile" : "target-NightlyCoverage-Debug-00053d14aef962459300.json",
+					"jsonFile" : "target-NightlyCoverage-00053d14aef962459300.json",
 					"name" : "NightlyCoverage",
 					"projectIndex" : 2
 				},
 				{
 					"directoryIndex" : 7,
 					"id" : "NightlyMemCheck::@abdbacd89c8133eee2b6",
-					"jsonFile" : "target-NightlyMemCheck-Debug-df1dda0c2c18ba5365f6.json",
+					"jsonFile" : "target-NightlyMemCheck-df1dda0c2c18ba5365f6.json",
 					"name" : "NightlyMemCheck",
 					"projectIndex" : 2
 				},
 				{
 					"directoryIndex" : 7,
 					"id" : "NightlyMemoryCheck::@abdbacd89c8133eee2b6",
-					"jsonFile" : "target-NightlyMemoryCheck-Debug-c8a30b7f16e6670b0a47.json",
+					"jsonFile" : "target-NightlyMemoryCheck-c8a30b7f16e6670b0a47.json",
 					"name" : "NightlyMemoryCheck",
 					"projectIndex" : 2
 				},
 				{
 					"directoryIndex" : 7,
 					"id" : "NightlyStart::@abdbacd89c8133eee2b6",
-					"jsonFile" : "target-NightlyStart-Debug-00611f6868ec1a5428cc.json",
+					"jsonFile" : "target-NightlyStart-00611f6868ec1a5428cc.json",
 					"name" : "NightlyStart",
 					"projectIndex" : 2
 				},
 				{
 					"directoryIndex" : 7,
 					"id" : "NightlySubmit::@abdbacd89c8133eee2b6",
-					"jsonFile" : "target-NightlySubmit-Debug-8afd3319b83426deed2b.json",
+					"jsonFile" : "target-NightlySubmit-8afd3319b83426deed2b.json",
 					"name" : "NightlySubmit",
 					"projectIndex" : 2
 				},
 				{
 					"directoryIndex" : 7,
 					"id" : "NightlyTest::@abdbacd89c8133eee2b6",
-					"jsonFile" : "target-NightlyTest-Debug-e74e26904d79d78e12be.json",
+					"jsonFile" : "target-NightlyTest-e74e26904d79d78e12be.json",
 					"name" : "NightlyTest",
 					"projectIndex" : 2
 				},
 				{
 					"directoryIndex" : 7,
 					"id" : "NightlyUpdate::@abdbacd89c8133eee2b6",
-					"jsonFile" : "target-NightlyUpdate-Debug-0992021330ae39a12f87.json",
+					"jsonFile" : "target-NightlyUpdate-0992021330ae39a12f87.json",
 					"name" : "NightlyUpdate",
 					"projectIndex" : 2
 				},
 				{
 					"directoryIndex" : 7,
 					"id" : "SheenBidi::@abdbacd89c8133eee2b6",
-					"jsonFile" : "target-SheenBidi-Debug-c253e6e506bb6f0d2085.json",
+					"jsonFile" : "target-SheenBidi-260e2803633169841a2a.json",
 					"name" : "SheenBidi",
 					"projectIndex" : 2
 				},
 				{
 					"directoryIndex" : 0,
 					"id" : "main::@6890427a1f51a3e7e1df",
-					"jsonFile" : "target-main-Debug-274c10f80970c37a6f67.json",
+					"jsonFile" : "target-main-50511d812c6b5b14456f.json",
 					"name" : "main",
 					"projectIndex" : 0
 				},
 				{
 					"directoryIndex" : 8,
 					"id" : "sfml-audio::@a153e5727587c53fce98",
-					"jsonFile" : "target-sfml-audio-Debug-b78970e94065efcae6f5.json",
+					"jsonFile" : "target-sfml-audio-93a9fe94ed44924ae927.json",
 					"name" : "sfml-audio",
 					"projectIndex" : 1
 				},
 				{
 					"directoryIndex" : 6,
 					"id" : "sfml-graphics::@98af38147d5fa7e70f61",
-					"jsonFile" : "target-sfml-graphics-Debug-d7feb8f5d4e7b32c84bf.json",
+					"jsonFile" : "target-sfml-graphics-4d48f80bdc151dbc82cf.json",
 					"name" : "sfml-graphics",
 					"projectIndex" : 1
 				},
 				{
 					"directoryIndex" : 5,
 					"id" : "sfml-network::@d7f79968b2699e7782cb",
-					"jsonFile" : "target-sfml-network-Debug-6cd2477fc0138505d5df.json",
+					"jsonFile" : "target-sfml-network-cfa53e94b58454371a14.json",
 					"name" : "sfml-network",
 					"projectIndex" : 1
 				},
 				{
 					"directoryIndex" : 3,
 					"id" : "sfml-system::@8cb1db2982443611e568",
-					"jsonFile" : "target-sfml-system-Debug-e4e3dbff138c71fb6916.json",
+					"jsonFile" : "target-sfml-system-0692fd7ef1c52e0141a5.json",
 					"name" : "sfml-system",
 					"projectIndex" : 1
 				},
 				{
 					"directoryIndex" : 4,
 					"id" : "sfml-window::@5730451e331e3690ae65",
-					"jsonFile" : "target-sfml-window-Debug-62fe266c162558ac3efa.json",
+					"jsonFile" : "target-sfml-window-f87a758f4e8e0c8dc71b.json",
 					"name" : "sfml-window",
 					"projectIndex" : 1
 				}

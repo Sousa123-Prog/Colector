@@ -3,7 +3,7 @@
 	"artifacts" : 
 	[
 		{
-			"path" : "_deps/sfml-build/lib/libsfml-audio-s-d.a"
+			"path" : "_deps/sfml-build/lib/libsfml-audio.a"
 		}
 	],
 	"backtrace" : 2,
@@ -129,7 +129,7 @@
 			"compileCommandFragments" : 
 			[
 				{
-					"fragment" : "-g -fvisibility=hidden -fvisibility-inlines-hidden"
+					"fragment" : "-fvisibility=hidden -fvisibility-inlines-hidden"
 				},
 				{
 					"backtrace" : 6,
@@ -321,7 +321,7 @@
 		}
 	},
 	"name" : "sfml-audio",
-	"nameOnDisk" : "libsfml-audio-s-d.a",
+	"nameOnDisk" : "libsfml-audio.a",
 	"paths" : 
 	{
 		"build" : "_deps/sfml-build/src/SFML/Audio",

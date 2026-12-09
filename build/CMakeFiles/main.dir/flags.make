@@ -6,5 +6,5 @@ CXX_DEFINES = -DSFML_STATIC
 
 CXX_INCLUDES = -I"/home/gabriel/Documents/c++ projects/SFML projects/Colector/include" -isystem "/home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/include"
 
-CXX_FLAGS = -g
+CXX_FLAGS = -std=gnu++20
 

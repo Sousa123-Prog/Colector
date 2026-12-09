@@ -50,7 +50,7 @@
 			"destination" : "lib",
 			"paths" : 
 			[
-				"_deps/sfml-build/lib/libsfml-network-s-d.a"
+				"_deps/sfml-build/lib/libsfml-network.a"
 			],
 			"targetId" : "sfml-network::@d7f79968b2699e7782cb",
 			"targetIndex" : 32,
