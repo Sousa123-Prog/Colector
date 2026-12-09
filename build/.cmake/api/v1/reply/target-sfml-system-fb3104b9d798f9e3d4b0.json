@@ -63,7 +63,7 @@
 			{
 				"command" : 3,
 				"file" : 2,
-				"line" : 78,
+				"line" : 68,
 				"parent" : 4
 			},
 			{
@@ -160,7 +160,19 @@
 				},
 				{
 					"backtrace" : 6,
-					"fragment" : "-Wno-unknown-warning-option"
+					"fragment" : "-Wmisleading-indentation"
+				},
+				{
+					"backtrace" : 6,
+					"fragment" : "-Wduplicated-cond"
+				},
+				{
+					"backtrace" : 6,
+					"fragment" : "-Wlogical-op"
+				},
+				{
+					"backtrace" : 6,
+					"fragment" : "-Wduplicated-branches"
 				}
 			],
 			"defines" : 

@@ -71,7 +71,7 @@
 			{
 				"command" : 4,
 				"file" : 2,
-				"line" : 78,
+				"line" : 68,
 				"parent" : 5
 			},
 			{
@@ -204,7 +204,19 @@
 				},
 				{
 					"backtrace" : 7,
-					"fragment" : "-Wno-unknown-warning-option"
+					"fragment" : "-Wmisleading-indentation"
+				},
+				{
+					"backtrace" : 7,
+					"fragment" : "-Wduplicated-cond"
+				},
+				{
+					"backtrace" : 7,
+					"fragment" : "-Wlogical-op"
+				},
+				{
+					"backtrace" : 7,
+					"fragment" : "-Wduplicated-branches"
 				},
 				{
 					"backtrace" : 8,
@@ -272,7 +284,6 @@
 				8,
 				12,
 				15,
-				16,
 				21,
 				23,
 				25,
@@ -294,6 +305,159 @@
 				60,
 				63,
 				65
+			]
+		},
+		{
+			"compileCommandFragments" : 
+			[
+				{
+					"fragment" : "-fvisibility=hidden -fvisibility-inlines-hidden"
+				},
+				{
+					"backtrace" : 6,
+					"fragment" : "-Wall"
+				},
+				{
+					"backtrace" : 6,
+					"fragment" : "-Wextra"
+				},
+				{
+					"backtrace" : 6,
+					"fragment" : "-Wshadow"
+				},
+				{
+					"backtrace" : 6,
+					"fragment" : "-Wnon-virtual-dtor"
+				},
+				{
+					"backtrace" : 6,
+					"fragment" : "-Wcast-align"
+				},
+				{
+					"backtrace" : 6,
+					"fragment" : "-Wunused"
+				},
+				{
+					"backtrace" : 6,
+					"fragment" : "-Woverloaded-virtual"
+				},
+				{
+					"backtrace" : 6,
+					"fragment" : "-Wconversion"
+				},
+				{
+					"backtrace" : 6,
+					"fragment" : "-Wsign-conversion"
+				},
+				{
+					"backtrace" : 6,
+					"fragment" : "-Wdouble-promotion"
+				},
+				{
+					"backtrace" : 6,
+					"fragment" : "-Wformat=2"
+				},
+				{
+					"backtrace" : 6,
+					"fragment" : "-Wimplicit-fallthrough"
+				},
+				{
+					"backtrace" : 6,
+					"fragment" : "-Wsuggest-override"
+				},
+				{
+					"backtrace" : 6,
+					"fragment" : "-Wnull-dereference"
+				},
+				{
+					"backtrace" : 6,
+					"fragment" : "-Wold-style-cast"
+				},
+				{
+					"backtrace" : 6,
+					"fragment" : "-Wpedantic"
+				},
+				{
+					"backtrace" : 7,
+					"fragment" : "-Wmisleading-indentation"
+				},
+				{
+					"backtrace" : 7,
+					"fragment" : "-Wduplicated-cond"
+				},
+				{
+					"backtrace" : 7,
+					"fragment" : "-Wlogical-op"
+				},
+				{
+					"backtrace" : 7,
+					"fragment" : "-Wduplicated-branches"
+				},
+				{
+					"backtrace" : 8,
+					"fragment" : "-DHAVE_HB_FEATURES_H"
+				},
+				{
+					"fragment" : "-fno-strict-aliasing"
+				}
+			],
+			"defines" : 
+			[
+				{
+					"backtrace" : 9,
+					"define" : "SFML_STATIC"
+				},
+				{
+					"backtrace" : 10,
+					"define" : "STBI_FAILURE_USERMSG"
+				}
+			],
+			"includes" : 
+			[
+				{
+					"backtrace" : 11,
+					"path" : "/home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/src"
+				},
+				{
+					"backtrace" : 11,
+					"isSystem" : true,
+					"path" : "/home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/include"
+				},
+				{
+					"backtrace" : 12,
+					"isSystem" : true,
+					"path" : "/home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/extlibs/headers/stb_image"
+				},
+				{
+					"backtrace" : 13,
+					"isSystem" : true,
+					"path" : "/home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/extlibs/headers/glad/include"
+				},
+				{
+					"backtrace" : 14,
+					"isSystem" : true,
+					"path" : "/home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/extlibs/headers/qoi"
+				},
+				{
+					"backtrace" : 15,
+					"isSystem" : true,
+					"path" : "/home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sheenbidi-src/Headers"
+				},
+				{
+					"backtrace" : 8,
+					"isSystem" : true,
+					"path" : "/usr/include/freetype2"
+				},
+				{
+					"backtrace" : 8,
+					"isSystem" : true,
+					"path" : "/usr/include/harfbuzz"
+				}
+			],
+			"language" : "CXX",
+			"sourceIndexes" : 
+			[
+				16
 			]
 		}
 	],
@@ -521,7 +685,7 @@
 		},
 		{
 			"backtrace" : 2,
-			"compileGroupIndex" : 0,
+			"compileGroupIndex" : 1,
 			"path" : "build/_deps/sfml-src/src/SFML/Graphics/Image.cpp",
 			"sourceGroupIndex" : 0
 		},
