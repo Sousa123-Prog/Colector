@@ -19,6 +19,7 @@ void Game::run() {
     sf::Vector2f direction;
     const float speed = 200;
     coin1.spawn();
+    sf::View camera(player.player.getPosition(), {800.f, 600.f});
 
     while(window.isOpen()) {        while (const std::optional event = window.pollEvent()) {
             if (event->is<sf::Event::Closed>()) {
@@ -34,11 +35,16 @@ void Game::run() {
         const float deltaTime = clock.restart().asSeconds();
 
         moneyLabel.setString("Pontos: " + std::to_string(money));
+
         player.update(deltaTime, direction, speed, window);
+
         coin1.coletar(player.player, coin1.coin, money);
+
         if (money == 100) {
             window.close();
         }
+
+        player.camera(camera, window);
 
         window.clear(sf::Color::Black);
 
