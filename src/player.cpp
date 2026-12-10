@@ -46,3 +46,8 @@ void Player::update(const float &deltaTime, sf::Vector2f &direction, const float
     pPosition.y = std::clamp(pPosition.y, 0.f, maxY);
     player.setPosition(pPosition);
 }
+
+void Player::camera(sf::View &camera, sf::RenderWindow &window) {
+    camera.setCenter(player.getPosition());
+    window.setView(camera);
+}
