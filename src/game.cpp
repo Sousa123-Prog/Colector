@@ -11,7 +11,6 @@ Game::Game()
 {
     moneyLabel.setCharacterSize(30);
     moneyLabel.setFillColor(sf::Color::White);
-    moneyLabel.setPosition({50, 50});
 }
 
 void Game::run() {
@@ -45,6 +44,8 @@ void Game::run() {
         }
 
         player.camera(camera, window);
+
+        moneyLabel.setPosition({player.player.getPosition().x - 390, player.player.getPosition().y - 290});
 
         window.clear(sf::Color::Black);
 

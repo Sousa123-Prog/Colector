@@ -73,57 +73,57 @@ CMakeFiles/main.dir/src/main.cpp.o: CMakeFiles/main.dir/flags.make
 CMakeFiles/main.dir/src/main.cpp.o: /home/gabriel/Documents/c++\ projects/SFML\ projects/Colector/src/main.cpp
 CMakeFiles/main.dir/src/main.cpp.o: CMakeFiles/main.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/home/gabriel/Documents/c++ projects/SFML projects/Colector/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/main.dir/src/main.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/main.dir/src/main.cpp.o -MF CMakeFiles/main.dir/src/main.cpp.o.d -o CMakeFiles/main.dir/src/main.cpp.o -c "/home/gabriel/Documents/c++ projects/SFML projects/Colector/src/main.cpp"
+	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/main.dir/src/main.cpp.o -MF CMakeFiles/main.dir/src/main.cpp.o.d -o CMakeFiles/main.dir/src/main.cpp.o -c "/home/gabriel/Documents/c++ projects/SFML projects/Colector/src/main.cpp"
 
 CMakeFiles/main.dir/src/main.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/main.dir/src/main.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E "/home/gabriel/Documents/c++ projects/SFML projects/Colector/src/main.cpp" > CMakeFiles/main.dir/src/main.cpp.i
+	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E "/home/gabriel/Documents/c++ projects/SFML projects/Colector/src/main.cpp" > CMakeFiles/main.dir/src/main.cpp.i
 
 CMakeFiles/main.dir/src/main.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/main.dir/src/main.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S "/home/gabriel/Documents/c++ projects/SFML projects/Colector/src/main.cpp" -o CMakeFiles/main.dir/src/main.cpp.s
+	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S "/home/gabriel/Documents/c++ projects/SFML projects/Colector/src/main.cpp" -o CMakeFiles/main.dir/src/main.cpp.s
 
 CMakeFiles/main.dir/src/game.cpp.o: CMakeFiles/main.dir/flags.make
 CMakeFiles/main.dir/src/game.cpp.o: /home/gabriel/Documents/c++\ projects/SFML\ projects/Colector/src/game.cpp
 CMakeFiles/main.dir/src/game.cpp.o: CMakeFiles/main.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/home/gabriel/Documents/c++ projects/SFML projects/Colector/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/main.dir/src/game.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/main.dir/src/game.cpp.o -MF CMakeFiles/main.dir/src/game.cpp.o.d -o CMakeFiles/main.dir/src/game.cpp.o -c "/home/gabriel/Documents/c++ projects/SFML projects/Colector/src/game.cpp"
+	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/main.dir/src/game.cpp.o -MF CMakeFiles/main.dir/src/game.cpp.o.d -o CMakeFiles/main.dir/src/game.cpp.o -c "/home/gabriel/Documents/c++ projects/SFML projects/Colector/src/game.cpp"
 
 CMakeFiles/main.dir/src/game.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/main.dir/src/game.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E "/home/gabriel/Documents/c++ projects/SFML projects/Colector/src/game.cpp" > CMakeFiles/main.dir/src/game.cpp.i
+	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E "/home/gabriel/Documents/c++ projects/SFML projects/Colector/src/game.cpp" > CMakeFiles/main.dir/src/game.cpp.i
 
 CMakeFiles/main.dir/src/game.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/main.dir/src/game.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S "/home/gabriel/Documents/c++ projects/SFML projects/Colector/src/game.cpp" -o CMakeFiles/main.dir/src/game.cpp.s
+	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S "/home/gabriel/Documents/c++ projects/SFML projects/Colector/src/game.cpp" -o CMakeFiles/main.dir/src/game.cpp.s
 
 CMakeFiles/main.dir/src/player.cpp.o: CMakeFiles/main.dir/flags.make
 CMakeFiles/main.dir/src/player.cpp.o: /home/gabriel/Documents/c++\ projects/SFML\ projects/Colector/src/player.cpp
 CMakeFiles/main.dir/src/player.cpp.o: CMakeFiles/main.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/home/gabriel/Documents/c++ projects/SFML projects/Colector/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/main.dir/src/player.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/main.dir/src/player.cpp.o -MF CMakeFiles/main.dir/src/player.cpp.o.d -o CMakeFiles/main.dir/src/player.cpp.o -c "/home/gabriel/Documents/c++ projects/SFML projects/Colector/src/player.cpp"
+	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/main.dir/src/player.cpp.o -MF CMakeFiles/main.dir/src/player.cpp.o.d -o CMakeFiles/main.dir/src/player.cpp.o -c "/home/gabriel/Documents/c++ projects/SFML projects/Colector/src/player.cpp"
 
 CMakeFiles/main.dir/src/player.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/main.dir/src/player.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E "/home/gabriel/Documents/c++ projects/SFML projects/Colector/src/player.cpp" > CMakeFiles/main.dir/src/player.cpp.i
+	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E "/home/gabriel/Documents/c++ projects/SFML projects/Colector/src/player.cpp" > CMakeFiles/main.dir/src/player.cpp.i
 
 CMakeFiles/main.dir/src/player.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/main.dir/src/player.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S "/home/gabriel/Documents/c++ projects/SFML projects/Colector/src/player.cpp" -o CMakeFiles/main.dir/src/player.cpp.s
+	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S "/home/gabriel/Documents/c++ projects/SFML projects/Colector/src/player.cpp" -o CMakeFiles/main.dir/src/player.cpp.s
 
 CMakeFiles/main.dir/src/coin.cpp.o: CMakeFiles/main.dir/flags.make
 CMakeFiles/main.dir/src/coin.cpp.o: /home/gabriel/Documents/c++\ projects/SFML\ projects/Colector/src/coin.cpp
 CMakeFiles/main.dir/src/coin.cpp.o: CMakeFiles/main.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/home/gabriel/Documents/c++ projects/SFML projects/Colector/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/main.dir/src/coin.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/main.dir/src/coin.cpp.o -MF CMakeFiles/main.dir/src/coin.cpp.o.d -o CMakeFiles/main.dir/src/coin.cpp.o -c "/home/gabriel/Documents/c++ projects/SFML projects/Colector/src/coin.cpp"
+	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/main.dir/src/coin.cpp.o -MF CMakeFiles/main.dir/src/coin.cpp.o.d -o CMakeFiles/main.dir/src/coin.cpp.o -c "/home/gabriel/Documents/c++ projects/SFML projects/Colector/src/coin.cpp"
 
 CMakeFiles/main.dir/src/coin.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/main.dir/src/coin.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E "/home/gabriel/Documents/c++ projects/SFML projects/Colector/src/coin.cpp" > CMakeFiles/main.dir/src/coin.cpp.i
+	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E "/home/gabriel/Documents/c++ projects/SFML projects/Colector/src/coin.cpp" > CMakeFiles/main.dir/src/coin.cpp.i
 
 CMakeFiles/main.dir/src/coin.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/main.dir/src/coin.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S "/home/gabriel/Documents/c++ projects/SFML projects/Colector/src/coin.cpp" -o CMakeFiles/main.dir/src/coin.cpp.s
+	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S "/home/gabriel/Documents/c++ projects/SFML projects/Colector/src/coin.cpp" -o CMakeFiles/main.dir/src/coin.cpp.s
 
 # Object files for target main
 main_OBJECTS = \

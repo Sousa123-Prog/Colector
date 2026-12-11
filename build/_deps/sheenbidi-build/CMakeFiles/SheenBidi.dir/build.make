@@ -73,15 +73,15 @@ _deps/sheenbidi-build/CMakeFiles/SheenBidi.dir/Source/SheenBidi.c.o: _deps/sheen
 _deps/sheenbidi-build/CMakeFiles/SheenBidi.dir/Source/SheenBidi.c.o: _deps/sheenbidi-src/Source/SheenBidi.c
 _deps/sheenbidi-build/CMakeFiles/SheenBidi.dir/Source/SheenBidi.c.o: _deps/sheenbidi-build/CMakeFiles/SheenBidi.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/home/gabriel/Documents/c++ projects/SFML projects/Colector/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_1) "Building C object _deps/sheenbidi-build/CMakeFiles/SheenBidi.dir/Source/SheenBidi.c.o"
-	cd "/home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sheenbidi-build" && /usr/bin/clang $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT _deps/sheenbidi-build/CMakeFiles/SheenBidi.dir/Source/SheenBidi.c.o -MF CMakeFiles/SheenBidi.dir/Source/SheenBidi.c.o.d -o CMakeFiles/SheenBidi.dir/Source/SheenBidi.c.o -c "/home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sheenbidi-src/Source/SheenBidi.c"
+	cd "/home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sheenbidi-build" && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT _deps/sheenbidi-build/CMakeFiles/SheenBidi.dir/Source/SheenBidi.c.o -MF CMakeFiles/SheenBidi.dir/Source/SheenBidi.c.o.d -o CMakeFiles/SheenBidi.dir/Source/SheenBidi.c.o -c "/home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sheenbidi-src/Source/SheenBidi.c"
 
 _deps/sheenbidi-build/CMakeFiles/SheenBidi.dir/Source/SheenBidi.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/SheenBidi.dir/Source/SheenBidi.c.i"
-	cd "/home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sheenbidi-build" && /usr/bin/clang $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E "/home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sheenbidi-src/Source/SheenBidi.c" > CMakeFiles/SheenBidi.dir/Source/SheenBidi.c.i
+	cd "/home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sheenbidi-build" && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E "/home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sheenbidi-src/Source/SheenBidi.c" > CMakeFiles/SheenBidi.dir/Source/SheenBidi.c.i
 
 _deps/sheenbidi-build/CMakeFiles/SheenBidi.dir/Source/SheenBidi.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/SheenBidi.dir/Source/SheenBidi.c.s"
-	cd "/home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sheenbidi-build" && /usr/bin/clang $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S "/home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sheenbidi-src/Source/SheenBidi.c" -o CMakeFiles/SheenBidi.dir/Source/SheenBidi.c.s
+	cd "/home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sheenbidi-build" && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S "/home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sheenbidi-src/Source/SheenBidi.c" -o CMakeFiles/SheenBidi.dir/Source/SheenBidi.c.s
 
 SheenBidi: _deps/sheenbidi-build/CMakeFiles/SheenBidi.dir/Source/SheenBidi.c.o
 SheenBidi: _deps/sheenbidi-build/CMakeFiles/SheenBidi.dir/build.make
