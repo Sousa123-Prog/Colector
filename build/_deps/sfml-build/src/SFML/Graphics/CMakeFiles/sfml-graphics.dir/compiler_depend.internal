@@ -6,7 +6,6 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/BlendMode.cpp.o
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/include/SFML/Config.hpp
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/include/SFML/Graphics/BlendMode.hpp
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/include/SFML/Graphics/Export.hpp
- /usr/include/stdc-predef.h
 
 _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/CircleShape.cpp.o
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/src/SFML/Graphics/CircleShape.cpp
@@ -33,8 +32,6 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/CircleShape.cpp.
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/include/SFML/System/Angle.inl
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/include/SFML/System/Vector2.hpp
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/include/SFML/System/Vector2.inl
- /usr/include/alloca.h
- /usr/include/assert.h
  /usr/include/c++/13/array
  /usr/include/c++/13/backward/binders.h
  /usr/include/c++/13/bit
@@ -109,6 +106,12 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/CircleShape.cpp.
  /usr/include/c++/13/type_traits
  /usr/include/c++/13/typeinfo
  /usr/include/c++/13/vector
+ /usr/include/x86_64-linux-gnu/c++/13/bits/c++allocator.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/cpu_defines.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h
+ /usr/include/alloca.h
+ /usr/include/assert.h
  /usr/include/endian.h
  /usr/include/features-time64.h
  /usr/include/features.h
@@ -162,17 +165,20 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/CircleShape.cpp.
  /usr/include/x86_64-linux-gnu/bits/waitstatus.h
  /usr/include/x86_64-linux-gnu/bits/wchar.h
  /usr/include/x86_64-linux-gnu/bits/wordsize.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/c++allocator.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/cpu_defines.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h
  /usr/include/x86_64-linux-gnu/gnu/stubs-64.h
  /usr/include/x86_64-linux-gnu/gnu/stubs.h
  /usr/include/x86_64-linux-gnu/sys/cdefs.h
  /usr/include/x86_64-linux-gnu/sys/select.h
  /usr/include/x86_64-linux-gnu/sys/types.h
- /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h
- /usr/lib/gcc/x86_64-linux-gnu/13/include/stdint.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_max_align_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_null.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_nullptr_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_offsetof.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_ptrdiff_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_size_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_wchar_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/stddef.h
+ /usr/lib/llvm-18/lib/clang/18/include/stdint.h
 
 _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/ConvexShape.cpp.o
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/src/SFML/Graphics/ConvexShape.cpp
@@ -199,8 +205,6 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/ConvexShape.cpp.
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/include/SFML/System/Angle.inl
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/include/SFML/System/Vector2.hpp
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/include/SFML/System/Vector2.inl
- /usr/include/alloca.h
- /usr/include/assert.h
  /usr/include/c++/13/array
  /usr/include/c++/13/backward/binders.h
  /usr/include/c++/13/bit
@@ -275,6 +279,12 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/ConvexShape.cpp.
  /usr/include/c++/13/type_traits
  /usr/include/c++/13/typeinfo
  /usr/include/c++/13/vector
+ /usr/include/x86_64-linux-gnu/c++/13/bits/c++allocator.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/cpu_defines.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h
+ /usr/include/alloca.h
+ /usr/include/assert.h
  /usr/include/endian.h
  /usr/include/features-time64.h
  /usr/include/features.h
@@ -328,17 +338,20 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/ConvexShape.cpp.
  /usr/include/x86_64-linux-gnu/bits/waitstatus.h
  /usr/include/x86_64-linux-gnu/bits/wchar.h
  /usr/include/x86_64-linux-gnu/bits/wordsize.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/c++allocator.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/cpu_defines.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h
  /usr/include/x86_64-linux-gnu/gnu/stubs-64.h
  /usr/include/x86_64-linux-gnu/gnu/stubs.h
  /usr/include/x86_64-linux-gnu/sys/cdefs.h
  /usr/include/x86_64-linux-gnu/sys/select.h
  /usr/include/x86_64-linux-gnu/sys/types.h
- /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h
- /usr/lib/gcc/x86_64-linux-gnu/13/include/stdint.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_max_align_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_null.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_nullptr_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_offsetof.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_ptrdiff_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_size_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_wchar_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/stddef.h
+ /usr/lib/llvm-18/lib/clang/18/include/stdint.h
 
 _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/Font.cpp.o
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/src/SFML/Graphics/Font.cpp
@@ -366,10 +379,6 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/Font.cpp.o
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/include/SFML/Window/Export.hpp
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/include/SFML/Window/GlResource.hpp
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/src/SFML/System/Utils.hpp
- /usr/include/alloca.h
- /usr/include/asm-generic/errno-base.h
- /usr/include/asm-generic/errno.h
- /usr/include/assert.h
  /usr/include/c++/13/atomic
  /usr/include/c++/13/backward/auto_ptr.h
  /usr/include/c++/13/backward/binders.h
@@ -527,6 +536,23 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/Font.cpp.o
  /usr/include/c++/13/unordered_map
  /usr/include/c++/13/utility
  /usr/include/c++/13/vector
+ /usr/include/x86_64-linux-gnu/c++/13/bits/atomic_word.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/c++allocator.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/c++locale.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/cpu_defines.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_base.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_inline.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/error_constants.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/gthr-default.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/gthr.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/messages_members.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/time_members.h
+ /usr/include/alloca.h
+ /usr/include/asm-generic/errno-base.h
+ /usr/include/asm-generic/errno.h
+ /usr/include/assert.h
  /usr/include/ctype.h
  /usr/include/endian.h
  /usr/include/errno.h
@@ -646,30 +672,29 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/Font.cpp.o
  /usr/include/x86_64-linux-gnu/bits/wctype-wchar.h
  /usr/include/x86_64-linux-gnu/bits/wordsize.h
  /usr/include/x86_64-linux-gnu/bits/xopen_lim.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/atomic_word.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/c++allocator.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/c++locale.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/cpu_defines.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_base.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_inline.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/error_constants.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/gthr-default.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/gthr.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/messages_members.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/time_members.h
  /usr/include/x86_64-linux-gnu/gnu/stubs-64.h
  /usr/include/x86_64-linux-gnu/gnu/stubs.h
  /usr/include/x86_64-linux-gnu/sys/cdefs.h
  /usr/include/x86_64-linux-gnu/sys/select.h
  /usr/include/x86_64-linux-gnu/sys/single_threaded.h
  /usr/include/x86_64-linux-gnu/sys/types.h
- /usr/lib/gcc/x86_64-linux-gnu/13/include/limits.h
- /usr/lib/gcc/x86_64-linux-gnu/13/include/stdarg.h
- /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h
- /usr/lib/gcc/x86_64-linux-gnu/13/include/stdint.h
- /usr/lib/gcc/x86_64-linux-gnu/13/include/syslimits.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stdarg___gnuc_va_list.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stdarg___va_copy.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stdarg_va_arg.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stdarg_va_copy.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stdarg_va_list.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_max_align_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_null.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_nullptr_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_offsetof.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_ptrdiff_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_size_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_wchar_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/limits.h
+ /usr/lib/llvm-18/lib/clang/18/include/sanitizer/tsan_interface.h
+ /usr/lib/llvm-18/lib/clang/18/include/stdarg.h
+ /usr/lib/llvm-18/lib/clang/18/include/stddef.h
+ /usr/lib/llvm-18/lib/clang/18/include/stdint.h
 
 _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/GLCheck.cpp.o
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/src/SFML/Graphics/GLCheck.cpp
@@ -686,10 +711,6 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/GLCheck.cpp.o
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/include/SFML/Window/GlResource.hpp
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/src/SFML/Graphics/GLCheck.hpp
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/src/SFML/Graphics/GLExtensions.hpp
- /usr/include/alloca.h
- /usr/include/asm-generic/errno-base.h
- /usr/include/asm-generic/errno.h
- /usr/include/assert.h
  /usr/include/c++/13/backward/auto_ptr.h
  /usr/include/c++/13/backward/binders.h
  /usr/include/c++/13/bit
@@ -830,6 +851,23 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/GLCheck.cpp.o
  /usr/include/c++/13/tuple
  /usr/include/c++/13/type_traits
  /usr/include/c++/13/typeinfo
+ /usr/include/x86_64-linux-gnu/c++/13/bits/atomic_word.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/c++allocator.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/c++locale.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/cpu_defines.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_base.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_inline.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/error_constants.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/gthr-default.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/gthr.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/messages_members.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/time_members.h
+ /usr/include/alloca.h
+ /usr/include/asm-generic/errno-base.h
+ /usr/include/asm-generic/errno.h
+ /usr/include/assert.h
  /usr/include/ctype.h
  /usr/include/endian.h
  /usr/include/errno.h
@@ -919,28 +957,24 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/GLCheck.cpp.o
  /usr/include/x86_64-linux-gnu/bits/wchar.h
  /usr/include/x86_64-linux-gnu/bits/wctype-wchar.h
  /usr/include/x86_64-linux-gnu/bits/wordsize.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/atomic_word.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/c++allocator.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/c++locale.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/cpu_defines.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_base.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_inline.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/error_constants.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/gthr-default.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/gthr.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/messages_members.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/time_members.h
  /usr/include/x86_64-linux-gnu/gnu/stubs-64.h
  /usr/include/x86_64-linux-gnu/gnu/stubs.h
  /usr/include/x86_64-linux-gnu/sys/cdefs.h
  /usr/include/x86_64-linux-gnu/sys/select.h
  /usr/include/x86_64-linux-gnu/sys/single_threaded.h
  /usr/include/x86_64-linux-gnu/sys/types.h
- /usr/lib/gcc/x86_64-linux-gnu/13/include/stdarg.h
- /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h
- /usr/lib/gcc/x86_64-linux-gnu/13/include/stdint.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stdarg___gnuc_va_list.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_max_align_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_null.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_nullptr_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_offsetof.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_ptrdiff_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_size_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_wchar_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/sanitizer/tsan_interface.h
+ /usr/lib/llvm-18/lib/clang/18/include/stdarg.h
+ /usr/lib/llvm-18/lib/clang/18/include/stddef.h
+ /usr/lib/llvm-18/lib/clang/18/include/stdint.h
 
 _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/GLExtensions.cpp.o
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/src/SFML/Graphics/GLExtensions.cpp
@@ -956,10 +990,6 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/GLExtensions.cpp
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/include/SFML/Window/Export.hpp
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/include/SFML/Window/GlResource.hpp
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/src/SFML/Graphics/GLExtensions.hpp
- /usr/include/alloca.h
- /usr/include/asm-generic/errno-base.h
- /usr/include/asm-generic/errno.h
- /usr/include/assert.h
  /usr/include/c++/13/backward/auto_ptr.h
  /usr/include/c++/13/backward/binders.h
  /usr/include/c++/13/bit
@@ -1080,6 +1110,21 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/GLExtensions.cpp
  /usr/include/c++/13/tuple
  /usr/include/c++/13/type_traits
  /usr/include/c++/13/typeinfo
+ /usr/include/x86_64-linux-gnu/c++/13/bits/atomic_word.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/c++allocator.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/c++locale.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/cpu_defines.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_base.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_inline.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/error_constants.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/gthr-default.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/gthr.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h
+ /usr/include/alloca.h
+ /usr/include/asm-generic/errno-base.h
+ /usr/include/asm-generic/errno.h
+ /usr/include/assert.h
  /usr/include/ctype.h
  /usr/include/endian.h
  /usr/include/errno.h
@@ -1170,26 +1215,24 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/GLExtensions.cpp
  /usr/include/x86_64-linux-gnu/bits/wchar.h
  /usr/include/x86_64-linux-gnu/bits/wctype-wchar.h
  /usr/include/x86_64-linux-gnu/bits/wordsize.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/atomic_word.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/c++allocator.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/c++locale.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/cpu_defines.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_base.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_inline.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/error_constants.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/gthr-default.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/gthr.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h
  /usr/include/x86_64-linux-gnu/gnu/stubs-64.h
  /usr/include/x86_64-linux-gnu/gnu/stubs.h
  /usr/include/x86_64-linux-gnu/sys/cdefs.h
  /usr/include/x86_64-linux-gnu/sys/select.h
  /usr/include/x86_64-linux-gnu/sys/single_threaded.h
  /usr/include/x86_64-linux-gnu/sys/types.h
- /usr/lib/gcc/x86_64-linux-gnu/13/include/stdarg.h
- /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h
- /usr/lib/gcc/x86_64-linux-gnu/13/include/stdint.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stdarg___gnuc_va_list.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_max_align_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_null.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_nullptr_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_offsetof.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_ptrdiff_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_size_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_wchar_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/sanitizer/tsan_interface.h
+ /usr/lib/llvm-18/lib/clang/18/include/stdarg.h
+ /usr/lib/llvm-18/lib/clang/18/include/stddef.h
+ /usr/lib/llvm-18/lib/clang/18/include/stdint.h
 
 _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/Glsl.cpp.o
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/src/SFML/Graphics/Glsl.cpp
@@ -1209,8 +1252,6 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/Glsl.cpp.o
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/include/SFML/System/Vector2.inl
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/include/SFML/System/Vector3.hpp
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/include/SFML/System/Vector3.inl
- /usr/include/alloca.h
- /usr/include/assert.h
  /usr/include/c++/13/algorithm
  /usr/include/c++/13/array
  /usr/include/c++/13/bit
@@ -1276,6 +1317,11 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/Glsl.cpp.o
  /usr/include/c++/13/tr1/special_function_util.h
  /usr/include/c++/13/type_traits
  /usr/include/c++/13/typeinfo
+ /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/cpu_defines.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h
+ /usr/include/alloca.h
+ /usr/include/assert.h
  /usr/include/endian.h
  /usr/include/features-time64.h
  /usr/include/features.h
@@ -1329,16 +1375,20 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/Glsl.cpp.o
  /usr/include/x86_64-linux-gnu/bits/waitstatus.h
  /usr/include/x86_64-linux-gnu/bits/wchar.h
  /usr/include/x86_64-linux-gnu/bits/wordsize.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/cpu_defines.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h
  /usr/include/x86_64-linux-gnu/gnu/stubs-64.h
  /usr/include/x86_64-linux-gnu/gnu/stubs.h
  /usr/include/x86_64-linux-gnu/sys/cdefs.h
  /usr/include/x86_64-linux-gnu/sys/select.h
  /usr/include/x86_64-linux-gnu/sys/types.h
- /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h
- /usr/lib/gcc/x86_64-linux-gnu/13/include/stdint.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_max_align_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_null.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_nullptr_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_offsetof.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_ptrdiff_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_size_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_wchar_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/stddef.h
+ /usr/lib/llvm-18/lib/clang/18/include/stdint.h
 
 _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/Image.cpp.o
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/src/SFML/Graphics/Image.cpp
@@ -1361,10 +1411,6 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/Image.cpp.o
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/include/SFML/System/Vector2.hpp
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/include/SFML/System/Vector2.inl
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/src/SFML/System/Utils.hpp
- /usr/include/alloca.h
- /usr/include/asm-generic/errno-base.h
- /usr/include/asm-generic/errno.h
- /usr/include/assert.h
  /usr/include/c++/13/algorithm
  /usr/include/c++/13/array
  /usr/include/c++/13/backward/auto_ptr.h
@@ -1526,6 +1572,25 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/Image.cpp.o
  /usr/include/c++/13/typeinfo
  /usr/include/c++/13/utility
  /usr/include/c++/13/vector
+ /usr/include/x86_64-linux-gnu/c++/13/bits/atomic_word.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/basic_file.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/c++allocator.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/c++io.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/c++locale.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/cpu_defines.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_base.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_inline.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/error_constants.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/gthr-default.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/gthr.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/messages_members.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/time_members.h
+ /usr/include/alloca.h
+ /usr/include/asm-generic/errno-base.h
+ /usr/include/asm-generic/errno.h
+ /usr/include/assert.h
  /usr/include/ctype.h
  /usr/include/endian.h
  /usr/include/errno.h
@@ -1624,36 +1689,33 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/Image.cpp.o
  /usr/include/x86_64-linux-gnu/bits/wctype-wchar.h
  /usr/include/x86_64-linux-gnu/bits/wordsize.h
  /usr/include/x86_64-linux-gnu/bits/xopen_lim.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/atomic_word.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/basic_file.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/c++allocator.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/c++io.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/c++locale.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/cpu_defines.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_base.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_inline.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/error_constants.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/gthr-default.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/gthr.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/messages_members.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/time_members.h
  /usr/include/x86_64-linux-gnu/gnu/stubs-64.h
  /usr/include/x86_64-linux-gnu/gnu/stubs.h
  /usr/include/x86_64-linux-gnu/sys/cdefs.h
  /usr/include/x86_64-linux-gnu/sys/select.h
  /usr/include/x86_64-linux-gnu/sys/single_threaded.h
  /usr/include/x86_64-linux-gnu/sys/types.h
- /usr/lib/gcc/x86_64-linux-gnu/13/include/emmintrin.h
- /usr/lib/gcc/x86_64-linux-gnu/13/include/limits.h
- /usr/lib/gcc/x86_64-linux-gnu/13/include/mm_malloc.h
- /usr/lib/gcc/x86_64-linux-gnu/13/include/mmintrin.h
- /usr/lib/gcc/x86_64-linux-gnu/13/include/stdarg.h
- /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h
- /usr/lib/gcc/x86_64-linux-gnu/13/include/stdint.h
- /usr/lib/gcc/x86_64-linux-gnu/13/include/syslimits.h
- /usr/lib/gcc/x86_64-linux-gnu/13/include/xmmintrin.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stdarg___gnuc_va_list.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stdarg___va_copy.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stdarg_va_arg.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stdarg_va_copy.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stdarg_va_list.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_max_align_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_null.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_nullptr_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_offsetof.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_ptrdiff_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_size_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_wchar_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/emmintrin.h
+ /usr/lib/llvm-18/lib/clang/18/include/limits.h
+ /usr/lib/llvm-18/lib/clang/18/include/mm_malloc.h
+ /usr/lib/llvm-18/lib/clang/18/include/mmintrin.h
+ /usr/lib/llvm-18/lib/clang/18/include/sanitizer/tsan_interface.h
+ /usr/lib/llvm-18/lib/clang/18/include/stdarg.h
+ /usr/lib/llvm-18/lib/clang/18/include/stddef.h
+ /usr/lib/llvm-18/lib/clang/18/include/stdint.h
+ /usr/lib/llvm-18/lib/clang/18/include/xmmintrin.h
 
 _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/RectangleShape.cpp.o
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/src/SFML/Graphics/RectangleShape.cpp
@@ -1680,8 +1742,6 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/RectangleShape.c
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/include/SFML/System/Angle.inl
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/include/SFML/System/Vector2.hpp
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/include/SFML/System/Vector2.inl
- /usr/include/alloca.h
- /usr/include/assert.h
  /usr/include/c++/13/array
  /usr/include/c++/13/backward/binders.h
  /usr/include/c++/13/bit
@@ -1756,6 +1816,12 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/RectangleShape.c
  /usr/include/c++/13/type_traits
  /usr/include/c++/13/typeinfo
  /usr/include/c++/13/vector
+ /usr/include/x86_64-linux-gnu/c++/13/bits/c++allocator.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/cpu_defines.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h
+ /usr/include/alloca.h
+ /usr/include/assert.h
  /usr/include/endian.h
  /usr/include/features-time64.h
  /usr/include/features.h
@@ -1809,17 +1875,20 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/RectangleShape.c
  /usr/include/x86_64-linux-gnu/bits/waitstatus.h
  /usr/include/x86_64-linux-gnu/bits/wchar.h
  /usr/include/x86_64-linux-gnu/bits/wordsize.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/c++allocator.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/cpu_defines.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h
  /usr/include/x86_64-linux-gnu/gnu/stubs-64.h
  /usr/include/x86_64-linux-gnu/gnu/stubs.h
  /usr/include/x86_64-linux-gnu/sys/cdefs.h
  /usr/include/x86_64-linux-gnu/sys/select.h
  /usr/include/x86_64-linux-gnu/sys/types.h
- /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h
- /usr/lib/gcc/x86_64-linux-gnu/13/include/stdint.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_max_align_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_null.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_nullptr_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_offsetof.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_ptrdiff_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_size_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_wchar_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/stddef.h
+ /usr/lib/llvm-18/lib/clang/18/include/stdint.h
 
 _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/RenderStates.cpp.o
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/src/SFML/Graphics/RenderStates.cpp
@@ -1837,8 +1906,6 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/RenderStates.cpp
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/include/SFML/System/Angle.inl
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/include/SFML/System/Vector2.hpp
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/include/SFML/System/Vector2.inl
- /usr/include/alloca.h
- /usr/include/assert.h
  /usr/include/c++/13/array
  /usr/include/c++/13/bit
  /usr/include/c++/13/bits/concept_check.h
@@ -1894,6 +1961,11 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/RenderStates.cpp
  /usr/include/c++/13/tr1/special_function_util.h
  /usr/include/c++/13/type_traits
  /usr/include/c++/13/typeinfo
+ /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/cpu_defines.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h
+ /usr/include/alloca.h
+ /usr/include/assert.h
  /usr/include/endian.h
  /usr/include/features-time64.h
  /usr/include/features.h
@@ -1943,15 +2015,19 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/RenderStates.cpp
  /usr/include/x86_64-linux-gnu/bits/waitflags.h
  /usr/include/x86_64-linux-gnu/bits/waitstatus.h
  /usr/include/x86_64-linux-gnu/bits/wordsize.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/cpu_defines.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h
  /usr/include/x86_64-linux-gnu/gnu/stubs-64.h
  /usr/include/x86_64-linux-gnu/gnu/stubs.h
  /usr/include/x86_64-linux-gnu/sys/cdefs.h
  /usr/include/x86_64-linux-gnu/sys/select.h
  /usr/include/x86_64-linux-gnu/sys/types.h
- /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_max_align_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_null.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_nullptr_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_offsetof.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_ptrdiff_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_size_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_wchar_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/stddef.h
 
 _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/RenderTarget.cpp.o
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/src/SFML/Graphics/RenderTarget.cpp
@@ -1992,10 +2068,6 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/RenderTarget.cpp
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/src/SFML/Graphics/GLCheck.hpp
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/src/SFML/Graphics/GLExtensions.hpp
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/src/SFML/System/EnumArray.hpp
- /usr/include/alloca.h
- /usr/include/asm-generic/errno-base.h
- /usr/include/asm-generic/errno.h
- /usr/include/assert.h
  /usr/include/c++/13/algorithm
  /usr/include/c++/13/array
  /usr/include/c++/13/backward/auto_ptr.h
@@ -2155,6 +2227,23 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/RenderTarget.cpp
  /usr/include/c++/13/type_traits
  /usr/include/c++/13/typeinfo
  /usr/include/c++/13/unordered_map
+ /usr/include/x86_64-linux-gnu/c++/13/bits/atomic_word.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/c++allocator.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/c++locale.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/cpu_defines.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_base.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_inline.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/error_constants.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/gthr-default.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/gthr.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/messages_members.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/time_members.h
+ /usr/include/alloca.h
+ /usr/include/asm-generic/errno-base.h
+ /usr/include/asm-generic/errno.h
+ /usr/include/assert.h
  /usr/include/ctype.h
  /usr/include/endian.h
  /usr/include/errno.h
@@ -2244,28 +2333,24 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/RenderTarget.cpp
  /usr/include/x86_64-linux-gnu/bits/wchar.h
  /usr/include/x86_64-linux-gnu/bits/wctype-wchar.h
  /usr/include/x86_64-linux-gnu/bits/wordsize.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/atomic_word.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/c++allocator.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/c++locale.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/cpu_defines.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_base.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_inline.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/error_constants.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/gthr-default.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/gthr.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/messages_members.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/time_members.h
  /usr/include/x86_64-linux-gnu/gnu/stubs-64.h
  /usr/include/x86_64-linux-gnu/gnu/stubs.h
  /usr/include/x86_64-linux-gnu/sys/cdefs.h
  /usr/include/x86_64-linux-gnu/sys/select.h
  /usr/include/x86_64-linux-gnu/sys/single_threaded.h
  /usr/include/x86_64-linux-gnu/sys/types.h
- /usr/lib/gcc/x86_64-linux-gnu/13/include/stdarg.h
- /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h
- /usr/lib/gcc/x86_64-linux-gnu/13/include/stdint.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stdarg___gnuc_va_list.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_max_align_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_null.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_nullptr_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_offsetof.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_ptrdiff_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_size_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_wchar_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/sanitizer/tsan_interface.h
+ /usr/lib/llvm-18/lib/clang/18/include/stdarg.h
+ /usr/lib/llvm-18/lib/clang/18/include/stddef.h
+ /usr/lib/llvm-18/lib/clang/18/include/stdint.h
 
 _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/RenderTexture.cpp.o
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/src/SFML/Graphics/RenderTexture.cpp
@@ -2300,10 +2385,6 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/RenderTexture.cp
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/src/SFML/Graphics/RenderTextureImpl.hpp
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/src/SFML/Graphics/RenderTextureImplDefault.hpp
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/src/SFML/Graphics/RenderTextureImplFBO.hpp
- /usr/include/alloca.h
- /usr/include/asm-generic/errno-base.h
- /usr/include/asm-generic/errno.h
- /usr/include/assert.h
  /usr/include/c++/13/array
  /usr/include/c++/13/backward/auto_ptr.h
  /usr/include/c++/13/backward/binders.h
@@ -2454,6 +2535,23 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/RenderTexture.cp
  /usr/include/c++/13/type_traits
  /usr/include/c++/13/typeinfo
  /usr/include/c++/13/unordered_map
+ /usr/include/x86_64-linux-gnu/c++/13/bits/atomic_word.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/c++allocator.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/c++locale.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/cpu_defines.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_base.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_inline.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/error_constants.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/gthr-default.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/gthr.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/messages_members.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/time_members.h
+ /usr/include/alloca.h
+ /usr/include/asm-generic/errno-base.h
+ /usr/include/asm-generic/errno.h
+ /usr/include/assert.h
  /usr/include/ctype.h
  /usr/include/endian.h
  /usr/include/errno.h
@@ -2543,28 +2641,24 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/RenderTexture.cp
  /usr/include/x86_64-linux-gnu/bits/wchar.h
  /usr/include/x86_64-linux-gnu/bits/wctype-wchar.h
  /usr/include/x86_64-linux-gnu/bits/wordsize.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/atomic_word.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/c++allocator.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/c++locale.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/cpu_defines.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_base.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_inline.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/error_constants.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/gthr-default.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/gthr.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/messages_members.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/time_members.h
  /usr/include/x86_64-linux-gnu/gnu/stubs-64.h
  /usr/include/x86_64-linux-gnu/gnu/stubs.h
  /usr/include/x86_64-linux-gnu/sys/cdefs.h
  /usr/include/x86_64-linux-gnu/sys/select.h
  /usr/include/x86_64-linux-gnu/sys/single_threaded.h
  /usr/include/x86_64-linux-gnu/sys/types.h
- /usr/lib/gcc/x86_64-linux-gnu/13/include/stdarg.h
- /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h
- /usr/lib/gcc/x86_64-linux-gnu/13/include/stdint.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stdarg___gnuc_va_list.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_max_align_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_null.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_nullptr_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_offsetof.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_ptrdiff_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_size_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_wchar_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/sanitizer/tsan_interface.h
+ /usr/lib/llvm-18/lib/clang/18/include/stdarg.h
+ /usr/lib/llvm-18/lib/clang/18/include/stddef.h
+ /usr/lib/llvm-18/lib/clang/18/include/stdint.h
 
 _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/RenderTextureImplDefault.cpp.o
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/src/SFML/Graphics/RenderTextureImplDefault.cpp
@@ -2583,8 +2677,6 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/RenderTextureImp
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/src/SFML/Graphics/RenderTextureImpl.hpp
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/src/SFML/Graphics/RenderTextureImplDefault.hpp
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/src/SFML/Graphics/TextureSaver.hpp
- /usr/include/alloca.h
- /usr/include/assert.h
  /usr/include/c++/13/backward/auto_ptr.h
  /usr/include/c++/13/backward/binders.h
  /usr/include/c++/13/bit
@@ -2674,6 +2766,15 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/RenderTextureImp
  /usr/include/c++/13/tuple
  /usr/include/c++/13/type_traits
  /usr/include/c++/13/typeinfo
+ /usr/include/x86_64-linux-gnu/c++/13/bits/atomic_word.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/c++allocator.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/cpu_defines.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/gthr-default.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/gthr.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h
+ /usr/include/alloca.h
+ /usr/include/assert.h
  /usr/include/endian.h
  /usr/include/features-time64.h
  /usr/include/features.h
@@ -2746,22 +2847,24 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/RenderTextureImp
  /usr/include/x86_64-linux-gnu/bits/waitstatus.h
  /usr/include/x86_64-linux-gnu/bits/wchar.h
  /usr/include/x86_64-linux-gnu/bits/wordsize.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/atomic_word.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/c++allocator.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/cpu_defines.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/gthr-default.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/gthr.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h
  /usr/include/x86_64-linux-gnu/gnu/stubs-64.h
  /usr/include/x86_64-linux-gnu/gnu/stubs.h
  /usr/include/x86_64-linux-gnu/sys/cdefs.h
  /usr/include/x86_64-linux-gnu/sys/select.h
  /usr/include/x86_64-linux-gnu/sys/single_threaded.h
  /usr/include/x86_64-linux-gnu/sys/types.h
- /usr/lib/gcc/x86_64-linux-gnu/13/include/stdarg.h
- /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h
- /usr/lib/gcc/x86_64-linux-gnu/13/include/stdint.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stdarg___gnuc_va_list.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_max_align_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_null.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_nullptr_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_offsetof.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_ptrdiff_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_size_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_wchar_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/sanitizer/tsan_interface.h
+ /usr/lib/llvm-18/lib/clang/18/include/stdarg.h
+ /usr/lib/llvm-18/lib/clang/18/include/stddef.h
+ /usr/lib/llvm-18/lib/clang/18/include/stdint.h
 
 _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/RenderTextureImplFBO.cpp.o
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/src/SFML/Graphics/RenderTextureImplFBO.cpp
@@ -2781,10 +2884,6 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/RenderTextureImp
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/src/SFML/Graphics/GLExtensions.hpp
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/src/SFML/Graphics/RenderTextureImpl.hpp
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/src/SFML/Graphics/RenderTextureImplFBO.hpp
- /usr/include/alloca.h
- /usr/include/asm-generic/errno-base.h
- /usr/include/asm-generic/errno.h
- /usr/include/assert.h
  /usr/include/c++/13/backward/auto_ptr.h
  /usr/include/c++/13/backward/binders.h
  /usr/include/c++/13/bit
@@ -2913,6 +3012,21 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/RenderTextureImp
  /usr/include/c++/13/typeinfo
  /usr/include/c++/13/unordered_map
  /usr/include/c++/13/utility
+ /usr/include/x86_64-linux-gnu/c++/13/bits/atomic_word.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/c++allocator.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/c++locale.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/cpu_defines.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_base.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_inline.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/error_constants.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/gthr-default.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/gthr.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h
+ /usr/include/alloca.h
+ /usr/include/asm-generic/errno-base.h
+ /usr/include/asm-generic/errno.h
+ /usr/include/assert.h
  /usr/include/ctype.h
  /usr/include/endian.h
  /usr/include/errno.h
@@ -3001,26 +3115,24 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/RenderTextureImp
  /usr/include/x86_64-linux-gnu/bits/wchar.h
  /usr/include/x86_64-linux-gnu/bits/wctype-wchar.h
  /usr/include/x86_64-linux-gnu/bits/wordsize.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/atomic_word.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/c++allocator.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/c++locale.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/cpu_defines.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_base.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_inline.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/error_constants.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/gthr-default.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/gthr.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h
  /usr/include/x86_64-linux-gnu/gnu/stubs-64.h
  /usr/include/x86_64-linux-gnu/gnu/stubs.h
  /usr/include/x86_64-linux-gnu/sys/cdefs.h
  /usr/include/x86_64-linux-gnu/sys/select.h
  /usr/include/x86_64-linux-gnu/sys/single_threaded.h
  /usr/include/x86_64-linux-gnu/sys/types.h
- /usr/lib/gcc/x86_64-linux-gnu/13/include/stdarg.h
- /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h
- /usr/lib/gcc/x86_64-linux-gnu/13/include/stdint.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stdarg___gnuc_va_list.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_max_align_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_null.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_nullptr_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_offsetof.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_ptrdiff_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_size_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_wchar_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/sanitizer/tsan_interface.h
+ /usr/lib/llvm-18/lib/clang/18/include/stdarg.h
+ /usr/lib/llvm-18/lib/clang/18/include/stddef.h
+ /usr/lib/llvm-18/lib/clang/18/include/stdint.h
 
 _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/RenderWindow.cpp.o
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/src/SFML/Graphics/RenderWindow.cpp
@@ -3078,10 +3190,6 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/RenderWindow.cpp
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/src/SFML/Graphics/GLExtensions.hpp
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/src/SFML/Graphics/RenderTextureImpl.hpp
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/src/SFML/Graphics/RenderTextureImplFBO.hpp
- /usr/include/alloca.h
- /usr/include/asm-generic/errno-base.h
- /usr/include/asm-generic/errno.h
- /usr/include/assert.h
  /usr/include/c++/13/array
  /usr/include/c++/13/backward/auto_ptr.h
  /usr/include/c++/13/backward/binders.h
@@ -3242,6 +3350,23 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/RenderWindow.cpp
  /usr/include/c++/13/utility
  /usr/include/c++/13/variant
  /usr/include/c++/13/vector
+ /usr/include/x86_64-linux-gnu/c++/13/bits/atomic_word.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/c++allocator.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/c++locale.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/cpu_defines.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_base.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_inline.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/error_constants.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/gthr-default.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/gthr.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/messages_members.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/time_members.h
+ /usr/include/alloca.h
+ /usr/include/asm-generic/errno-base.h
+ /usr/include/asm-generic/errno.h
+ /usr/include/assert.h
  /usr/include/ctype.h
  /usr/include/endian.h
  /usr/include/errno.h
@@ -3331,28 +3456,24 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/RenderWindow.cpp
  /usr/include/x86_64-linux-gnu/bits/wchar.h
  /usr/include/x86_64-linux-gnu/bits/wctype-wchar.h
  /usr/include/x86_64-linux-gnu/bits/wordsize.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/atomic_word.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/c++allocator.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/c++locale.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/cpu_defines.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_base.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_inline.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/error_constants.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/gthr-default.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/gthr.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/messages_members.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/time_members.h
  /usr/include/x86_64-linux-gnu/gnu/stubs-64.h
  /usr/include/x86_64-linux-gnu/gnu/stubs.h
  /usr/include/x86_64-linux-gnu/sys/cdefs.h
  /usr/include/x86_64-linux-gnu/sys/select.h
  /usr/include/x86_64-linux-gnu/sys/single_threaded.h
  /usr/include/x86_64-linux-gnu/sys/types.h
- /usr/lib/gcc/x86_64-linux-gnu/13/include/stdarg.h
- /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h
- /usr/lib/gcc/x86_64-linux-gnu/13/include/stdint.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stdarg___gnuc_va_list.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_max_align_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_null.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_nullptr_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_offsetof.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_ptrdiff_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_size_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_wchar_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/sanitizer/tsan_interface.h
+ /usr/lib/llvm-18/lib/clang/18/include/stdarg.h
+ /usr/lib/llvm-18/lib/clang/18/include/stddef.h
+ /usr/lib/llvm-18/lib/clang/18/include/stdint.h
 
 _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/Shader.cpp.o
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/src/SFML/Graphics/Shader.cpp
@@ -3383,10 +3504,6 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/Shader.cpp.o
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/src/SFML/Graphics/GLCheck.hpp
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/src/SFML/Graphics/GLExtensions.hpp
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/src/SFML/System/Utils.hpp
- /usr/include/alloca.h
- /usr/include/asm-generic/errno-base.h
- /usr/include/asm-generic/errno.h
- /usr/include/assert.h
  /usr/include/c++/13/array
  /usr/include/c++/13/backward/auto_ptr.h
  /usr/include/c++/13/backward/binders.h
@@ -3545,6 +3662,25 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/Shader.cpp.o
  /usr/include/c++/13/unordered_map
  /usr/include/c++/13/utility
  /usr/include/c++/13/vector
+ /usr/include/x86_64-linux-gnu/c++/13/bits/atomic_word.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/basic_file.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/c++allocator.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/c++io.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/c++locale.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/cpu_defines.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_base.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_inline.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/error_constants.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/gthr-default.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/gthr.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/messages_members.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/time_members.h
+ /usr/include/alloca.h
+ /usr/include/asm-generic/errno-base.h
+ /usr/include/asm-generic/errno.h
+ /usr/include/assert.h
  /usr/include/ctype.h
  /usr/include/endian.h
  /usr/include/errno.h
@@ -3634,30 +3770,24 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/Shader.cpp.o
  /usr/include/x86_64-linux-gnu/bits/wchar.h
  /usr/include/x86_64-linux-gnu/bits/wctype-wchar.h
  /usr/include/x86_64-linux-gnu/bits/wordsize.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/atomic_word.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/basic_file.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/c++allocator.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/c++io.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/c++locale.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/cpu_defines.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_base.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_inline.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/error_constants.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/gthr-default.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/gthr.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/messages_members.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/time_members.h
  /usr/include/x86_64-linux-gnu/gnu/stubs-64.h
  /usr/include/x86_64-linux-gnu/gnu/stubs.h
  /usr/include/x86_64-linux-gnu/sys/cdefs.h
  /usr/include/x86_64-linux-gnu/sys/select.h
  /usr/include/x86_64-linux-gnu/sys/single_threaded.h
  /usr/include/x86_64-linux-gnu/sys/types.h
- /usr/lib/gcc/x86_64-linux-gnu/13/include/stdarg.h
- /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h
- /usr/lib/gcc/x86_64-linux-gnu/13/include/stdint.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stdarg___gnuc_va_list.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_max_align_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_null.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_nullptr_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_offsetof.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_ptrdiff_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_size_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_wchar_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/sanitizer/tsan_interface.h
+ /usr/lib/llvm-18/lib/clang/18/include/stdarg.h
+ /usr/lib/llvm-18/lib/clang/18/include/stddef.h
+ /usr/lib/llvm-18/lib/clang/18/include/stdint.h
 
 _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/Shape.cpp.o
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/src/SFML/Graphics/Shape.cpp
@@ -3688,10 +3818,6 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/Shape.cpp.o
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/include/SFML/System/Vector2.inl
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/include/SFML/Window/Export.hpp
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/include/SFML/Window/GlResource.hpp
- /usr/include/alloca.h
- /usr/include/asm-generic/errno-base.h
- /usr/include/asm-generic/errno.h
- /usr/include/assert.h
  /usr/include/c++/13/algorithm
  /usr/include/c++/13/array
  /usr/include/c++/13/backward/auto_ptr.h
@@ -3846,6 +3972,23 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/Shape.cpp.o
  /usr/include/c++/13/type_traits
  /usr/include/c++/13/typeinfo
  /usr/include/c++/13/vector
+ /usr/include/x86_64-linux-gnu/c++/13/bits/atomic_word.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/c++allocator.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/c++locale.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/cpu_defines.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_base.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_inline.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/error_constants.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/gthr-default.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/gthr.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/messages_members.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/time_members.h
+ /usr/include/alloca.h
+ /usr/include/asm-generic/errno-base.h
+ /usr/include/asm-generic/errno.h
+ /usr/include/assert.h
  /usr/include/ctype.h
  /usr/include/endian.h
  /usr/include/errno.h
@@ -3935,28 +4078,24 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/Shape.cpp.o
  /usr/include/x86_64-linux-gnu/bits/wchar.h
  /usr/include/x86_64-linux-gnu/bits/wctype-wchar.h
  /usr/include/x86_64-linux-gnu/bits/wordsize.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/atomic_word.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/c++allocator.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/c++locale.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/cpu_defines.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_base.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_inline.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/error_constants.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/gthr-default.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/gthr.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/messages_members.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/time_members.h
  /usr/include/x86_64-linux-gnu/gnu/stubs-64.h
  /usr/include/x86_64-linux-gnu/gnu/stubs.h
  /usr/include/x86_64-linux-gnu/sys/cdefs.h
  /usr/include/x86_64-linux-gnu/sys/select.h
  /usr/include/x86_64-linux-gnu/sys/single_threaded.h
  /usr/include/x86_64-linux-gnu/sys/types.h
- /usr/lib/gcc/x86_64-linux-gnu/13/include/stdarg.h
- /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h
- /usr/lib/gcc/x86_64-linux-gnu/13/include/stdint.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stdarg___gnuc_va_list.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_max_align_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_null.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_nullptr_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_offsetof.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_ptrdiff_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_size_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_wchar_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/sanitizer/tsan_interface.h
+ /usr/lib/llvm-18/lib/clang/18/include/stdarg.h
+ /usr/lib/llvm-18/lib/clang/18/include/stddef.h
+ /usr/lib/llvm-18/lib/clang/18/include/stdint.h
 
 _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/Sprite.cpp.o
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/src/SFML/Graphics/Sprite.cpp
@@ -3986,10 +4125,6 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/Sprite.cpp.o
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/include/SFML/System/Vector2.inl
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/include/SFML/Window/Export.hpp
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/include/SFML/Window/GlResource.hpp
- /usr/include/alloca.h
- /usr/include/asm-generic/errno-base.h
- /usr/include/asm-generic/errno.h
- /usr/include/assert.h
  /usr/include/c++/13/array
  /usr/include/c++/13/backward/auto_ptr.h
  /usr/include/c++/13/backward/binders.h
@@ -4134,6 +4269,23 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/Sprite.cpp.o
  /usr/include/c++/13/tuple
  /usr/include/c++/13/type_traits
  /usr/include/c++/13/typeinfo
+ /usr/include/x86_64-linux-gnu/c++/13/bits/atomic_word.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/c++allocator.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/c++locale.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/cpu_defines.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_base.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_inline.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/error_constants.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/gthr-default.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/gthr.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/messages_members.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/time_members.h
+ /usr/include/alloca.h
+ /usr/include/asm-generic/errno-base.h
+ /usr/include/asm-generic/errno.h
+ /usr/include/assert.h
  /usr/include/ctype.h
  /usr/include/endian.h
  /usr/include/errno.h
@@ -4223,35 +4375,30 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/Sprite.cpp.o
  /usr/include/x86_64-linux-gnu/bits/wchar.h
  /usr/include/x86_64-linux-gnu/bits/wctype-wchar.h
  /usr/include/x86_64-linux-gnu/bits/wordsize.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/atomic_word.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/c++allocator.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/c++locale.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/cpu_defines.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_base.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_inline.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/error_constants.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/gthr-default.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/gthr.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/messages_members.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/time_members.h
  /usr/include/x86_64-linux-gnu/gnu/stubs-64.h
  /usr/include/x86_64-linux-gnu/gnu/stubs.h
  /usr/include/x86_64-linux-gnu/sys/cdefs.h
  /usr/include/x86_64-linux-gnu/sys/select.h
  /usr/include/x86_64-linux-gnu/sys/single_threaded.h
  /usr/include/x86_64-linux-gnu/sys/types.h
- /usr/lib/gcc/x86_64-linux-gnu/13/include/stdarg.h
- /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h
- /usr/lib/gcc/x86_64-linux-gnu/13/include/stdint.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stdarg___gnuc_va_list.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_max_align_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_null.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_nullptr_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_offsetof.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_ptrdiff_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_size_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_wchar_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/sanitizer/tsan_interface.h
+ /usr/lib/llvm-18/lib/clang/18/include/stdarg.h
+ /usr/lib/llvm-18/lib/clang/18/include/stddef.h
+ /usr/lib/llvm-18/lib/clang/18/include/stdint.h
 
 _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/StencilMode.cpp.o
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/src/SFML/Graphics/StencilMode.cpp
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/include/SFML/Config.hpp
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/include/SFML/Graphics/Export.hpp
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/include/SFML/Graphics/StencilMode.hpp
- /usr/include/stdc-predef.h
 
 _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/Text.cpp.o
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/src/SFML/Graphics/Text.cpp
@@ -4312,10 +4459,6 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/Text.cpp.o
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sheenbidi-src/Headers/SheenBidi/SBTextType.h
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sheenbidi-src/Headers/SheenBidi/SBVersion.h
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sheenbidi-src/Headers/SheenBidi/SheenBidi.h
- /usr/include/alloca.h
- /usr/include/asm-generic/errno-base.h
- /usr/include/asm-generic/errno.h
- /usr/include/assert.h
  /usr/include/c++/13/algorithm
  /usr/include/c++/13/array
  /usr/include/c++/13/backward/auto_ptr.h
@@ -4486,6 +4629,23 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/Text.cpp.o
  /usr/include/c++/13/unordered_map
  /usr/include/c++/13/utility
  /usr/include/c++/13/vector
+ /usr/include/x86_64-linux-gnu/c++/13/bits/atomic_word.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/c++allocator.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/c++locale.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/cpu_defines.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_base.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_inline.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/error_constants.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/gthr-default.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/gthr.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/messages_members.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/time_members.h
+ /usr/include/alloca.h
+ /usr/include/asm-generic/errno-base.h
+ /usr/include/asm-generic/errno.h
+ /usr/include/assert.h
  /usr/include/ctype.h
  /usr/include/endian.h
  /usr/include/errno.h
@@ -4617,30 +4777,29 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/Text.cpp.o
  /usr/include/x86_64-linux-gnu/bits/wctype-wchar.h
  /usr/include/x86_64-linux-gnu/bits/wordsize.h
  /usr/include/x86_64-linux-gnu/bits/xopen_lim.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/atomic_word.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/c++allocator.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/c++locale.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/cpu_defines.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_base.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_inline.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/error_constants.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/gthr-default.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/gthr.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/messages_members.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/time_members.h
  /usr/include/x86_64-linux-gnu/gnu/stubs-64.h
  /usr/include/x86_64-linux-gnu/gnu/stubs.h
  /usr/include/x86_64-linux-gnu/sys/cdefs.h
  /usr/include/x86_64-linux-gnu/sys/select.h
  /usr/include/x86_64-linux-gnu/sys/single_threaded.h
  /usr/include/x86_64-linux-gnu/sys/types.h
- /usr/lib/gcc/x86_64-linux-gnu/13/include/limits.h
- /usr/lib/gcc/x86_64-linux-gnu/13/include/stdarg.h
- /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h
- /usr/lib/gcc/x86_64-linux-gnu/13/include/stdint.h
- /usr/lib/gcc/x86_64-linux-gnu/13/include/syslimits.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stdarg___gnuc_va_list.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stdarg___va_copy.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stdarg_va_arg.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stdarg_va_copy.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stdarg_va_list.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_max_align_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_null.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_nullptr_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_offsetof.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_ptrdiff_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_size_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_wchar_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/limits.h
+ /usr/lib/llvm-18/lib/clang/18/include/sanitizer/tsan_interface.h
+ /usr/lib/llvm-18/lib/clang/18/include/stdarg.h
+ /usr/lib/llvm-18/lib/clang/18/include/stddef.h
+ /usr/lib/llvm-18/lib/clang/18/include/stdint.h
 
 _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/Texture.cpp.o
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/src/SFML/Graphics/Texture.cpp
@@ -4689,10 +4848,6 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/Texture.cpp.o
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/src/SFML/Graphics/GLCheck.hpp
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/src/SFML/Graphics/GLExtensions.hpp
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/src/SFML/Graphics/TextureSaver.hpp
- /usr/include/alloca.h
- /usr/include/asm-generic/errno-base.h
- /usr/include/asm-generic/errno.h
- /usr/include/assert.h
  /usr/include/c++/13/algorithm
  /usr/include/c++/13/array
  /usr/include/c++/13/atomic
@@ -4855,6 +5010,23 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/Texture.cpp.o
  /usr/include/c++/13/utility
  /usr/include/c++/13/variant
  /usr/include/c++/13/vector
+ /usr/include/x86_64-linux-gnu/c++/13/bits/atomic_word.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/c++allocator.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/c++locale.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/cpu_defines.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_base.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_inline.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/error_constants.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/gthr-default.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/gthr.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/messages_members.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/time_members.h
+ /usr/include/alloca.h
+ /usr/include/asm-generic/errno-base.h
+ /usr/include/asm-generic/errno.h
+ /usr/include/assert.h
  /usr/include/ctype.h
  /usr/include/endian.h
  /usr/include/errno.h
@@ -4946,28 +5118,24 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/Texture.cpp.o
  /usr/include/x86_64-linux-gnu/bits/wchar.h
  /usr/include/x86_64-linux-gnu/bits/wctype-wchar.h
  /usr/include/x86_64-linux-gnu/bits/wordsize.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/atomic_word.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/c++allocator.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/c++locale.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/cpu_defines.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_base.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_inline.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/error_constants.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/gthr-default.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/gthr.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/messages_members.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/time_members.h
  /usr/include/x86_64-linux-gnu/gnu/stubs-64.h
  /usr/include/x86_64-linux-gnu/gnu/stubs.h
  /usr/include/x86_64-linux-gnu/sys/cdefs.h
  /usr/include/x86_64-linux-gnu/sys/select.h
  /usr/include/x86_64-linux-gnu/sys/single_threaded.h
  /usr/include/x86_64-linux-gnu/sys/types.h
- /usr/lib/gcc/x86_64-linux-gnu/13/include/stdarg.h
- /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h
- /usr/lib/gcc/x86_64-linux-gnu/13/include/stdint.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stdarg___gnuc_va_list.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_max_align_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_null.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_nullptr_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_offsetof.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_ptrdiff_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_size_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_wchar_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/sanitizer/tsan_interface.h
+ /usr/lib/llvm-18/lib/clang/18/include/stdarg.h
+ /usr/lib/llvm-18/lib/clang/18/include/stddef.h
+ /usr/lib/llvm-18/lib/clang/18/include/stdint.h
 
 _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/TextureSaver.cpp.o
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/src/SFML/Graphics/TextureSaver.cpp
@@ -5011,6 +5179,9 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/TextureSaver.cpp
  /usr/include/c++/13/pstl/pstl_config.h
  /usr/include/c++/13/string_view
  /usr/include/c++/13/type_traits
+ /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/cpu_defines.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h
  /usr/include/features-time64.h
  /usr/include/features.h
  /usr/include/stdc-predef.h
@@ -5036,15 +5207,16 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/TextureSaver.cpp
  /usr/include/x86_64-linux-gnu/bits/typesizes.h
  /usr/include/x86_64-linux-gnu/bits/wchar.h
  /usr/include/x86_64-linux-gnu/bits/wordsize.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/cpu_defines.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h
  /usr/include/x86_64-linux-gnu/gnu/stubs-64.h
  /usr/include/x86_64-linux-gnu/gnu/stubs.h
  /usr/include/x86_64-linux-gnu/sys/cdefs.h
- /usr/lib/gcc/x86_64-linux-gnu/13/include/stdarg.h
- /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h
- /usr/lib/gcc/x86_64-linux-gnu/13/include/stdint.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stdarg___gnuc_va_list.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_null.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_size_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_wchar_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/stdarg.h
+ /usr/lib/llvm-18/lib/clang/18/include/stddef.h
+ /usr/lib/llvm-18/lib/clang/18/include/stdint.h
 
 _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/Transform.cpp.o
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/src/SFML/Graphics/Transform.cpp
@@ -5058,8 +5230,6 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/Transform.cpp.o
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/include/SFML/System/Angle.inl
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/include/SFML/System/Vector2.hpp
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/include/SFML/System/Vector2.inl
- /usr/include/alloca.h
- /usr/include/assert.h
  /usr/include/c++/13/array
  /usr/include/c++/13/bit
  /usr/include/c++/13/bits/concept_check.h
@@ -5115,6 +5285,11 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/Transform.cpp.o
  /usr/include/c++/13/tr1/special_function_util.h
  /usr/include/c++/13/type_traits
  /usr/include/c++/13/typeinfo
+ /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/cpu_defines.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h
+ /usr/include/alloca.h
+ /usr/include/assert.h
  /usr/include/endian.h
  /usr/include/features-time64.h
  /usr/include/features.h
@@ -5164,15 +5339,19 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/Transform.cpp.o
  /usr/include/x86_64-linux-gnu/bits/waitflags.h
  /usr/include/x86_64-linux-gnu/bits/waitstatus.h
  /usr/include/x86_64-linux-gnu/bits/wordsize.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/cpu_defines.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h
  /usr/include/x86_64-linux-gnu/gnu/stubs-64.h
  /usr/include/x86_64-linux-gnu/gnu/stubs.h
  /usr/include/x86_64-linux-gnu/sys/cdefs.h
  /usr/include/x86_64-linux-gnu/sys/select.h
  /usr/include/x86_64-linux-gnu/sys/types.h
- /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_max_align_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_null.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_nullptr_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_offsetof.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_ptrdiff_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_size_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_wchar_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/stddef.h
 
 _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/Transformable.cpp.o
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/src/SFML/Graphics/Transformable.cpp
@@ -5187,8 +5366,6 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/Transformable.cp
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/include/SFML/System/Angle.inl
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/include/SFML/System/Vector2.hpp
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/include/SFML/System/Vector2.inl
- /usr/include/alloca.h
- /usr/include/assert.h
  /usr/include/c++/13/array
  /usr/include/c++/13/bit
  /usr/include/c++/13/bits/concept_check.h
@@ -5244,6 +5421,11 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/Transformable.cp
  /usr/include/c++/13/tr1/special_function_util.h
  /usr/include/c++/13/type_traits
  /usr/include/c++/13/typeinfo
+ /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/cpu_defines.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h
+ /usr/include/alloca.h
+ /usr/include/assert.h
  /usr/include/endian.h
  /usr/include/features-time64.h
  /usr/include/features.h
@@ -5293,15 +5475,19 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/Transformable.cp
  /usr/include/x86_64-linux-gnu/bits/waitflags.h
  /usr/include/x86_64-linux-gnu/bits/waitstatus.h
  /usr/include/x86_64-linux-gnu/bits/wordsize.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/cpu_defines.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h
  /usr/include/x86_64-linux-gnu/gnu/stubs-64.h
  /usr/include/x86_64-linux-gnu/gnu/stubs.h
  /usr/include/x86_64-linux-gnu/sys/cdefs.h
  /usr/include/x86_64-linux-gnu/sys/select.h
  /usr/include/x86_64-linux-gnu/sys/types.h
- /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_max_align_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_null.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_nullptr_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_offsetof.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_ptrdiff_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_size_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_wchar_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/stddef.h
 
 _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/VertexArray.cpp.o
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/src/SFML/Graphics/VertexArray.cpp
@@ -5327,8 +5513,6 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/VertexArray.cpp.
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/include/SFML/System/Angle.inl
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/include/SFML/System/Vector2.hpp
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/include/SFML/System/Vector2.inl
- /usr/include/alloca.h
- /usr/include/assert.h
  /usr/include/c++/13/array
  /usr/include/c++/13/backward/binders.h
  /usr/include/c++/13/bit
@@ -5403,6 +5587,12 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/VertexArray.cpp.
  /usr/include/c++/13/type_traits
  /usr/include/c++/13/typeinfo
  /usr/include/c++/13/vector
+ /usr/include/x86_64-linux-gnu/c++/13/bits/c++allocator.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/cpu_defines.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h
+ /usr/include/alloca.h
+ /usr/include/assert.h
  /usr/include/endian.h
  /usr/include/features-time64.h
  /usr/include/features.h
@@ -5456,17 +5646,20 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/VertexArray.cpp.
  /usr/include/x86_64-linux-gnu/bits/waitstatus.h
  /usr/include/x86_64-linux-gnu/bits/wchar.h
  /usr/include/x86_64-linux-gnu/bits/wordsize.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/c++allocator.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/cpu_defines.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h
  /usr/include/x86_64-linux-gnu/gnu/stubs-64.h
  /usr/include/x86_64-linux-gnu/gnu/stubs.h
  /usr/include/x86_64-linux-gnu/sys/cdefs.h
  /usr/include/x86_64-linux-gnu/sys/select.h
  /usr/include/x86_64-linux-gnu/sys/types.h
- /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h
- /usr/lib/gcc/x86_64-linux-gnu/13/include/stdint.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_max_align_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_null.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_nullptr_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_offsetof.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_ptrdiff_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_size_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_wchar_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/stddef.h
+ /usr/lib/llvm-18/lib/clang/18/include/stdint.h
 
 _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/VertexBuffer.cpp.o
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/src/SFML/Graphics/VertexBuffer.cpp
@@ -5499,10 +5692,6 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/VertexBuffer.cpp
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/include/SFML/Window/GlResource.hpp
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/src/SFML/Graphics/GLCheck.hpp
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/src/SFML/Graphics/GLExtensions.hpp
- /usr/include/alloca.h
- /usr/include/asm-generic/errno-base.h
- /usr/include/asm-generic/errno.h
- /usr/include/assert.h
  /usr/include/c++/13/array
  /usr/include/c++/13/backward/auto_ptr.h
  /usr/include/c++/13/backward/binders.h
@@ -5629,6 +5818,21 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/VertexBuffer.cpp
  /usr/include/c++/13/type_traits
  /usr/include/c++/13/typeinfo
  /usr/include/c++/13/utility
+ /usr/include/x86_64-linux-gnu/c++/13/bits/atomic_word.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/c++allocator.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/c++locale.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/cpu_defines.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_base.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_inline.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/error_constants.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/gthr-default.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/gthr.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h
+ /usr/include/alloca.h
+ /usr/include/asm-generic/errno-base.h
+ /usr/include/asm-generic/errno.h
+ /usr/include/assert.h
  /usr/include/ctype.h
  /usr/include/endian.h
  /usr/include/errno.h
@@ -5719,26 +5923,24 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/VertexBuffer.cpp
  /usr/include/x86_64-linux-gnu/bits/wchar.h
  /usr/include/x86_64-linux-gnu/bits/wctype-wchar.h
  /usr/include/x86_64-linux-gnu/bits/wordsize.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/atomic_word.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/c++allocator.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/c++locale.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/cpu_defines.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_base.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_inline.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/error_constants.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/gthr-default.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/gthr.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h
  /usr/include/x86_64-linux-gnu/gnu/stubs-64.h
  /usr/include/x86_64-linux-gnu/gnu/stubs.h
  /usr/include/x86_64-linux-gnu/sys/cdefs.h
  /usr/include/x86_64-linux-gnu/sys/select.h
  /usr/include/x86_64-linux-gnu/sys/single_threaded.h
  /usr/include/x86_64-linux-gnu/sys/types.h
- /usr/lib/gcc/x86_64-linux-gnu/13/include/stdarg.h
- /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h
- /usr/lib/gcc/x86_64-linux-gnu/13/include/stdint.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stdarg___gnuc_va_list.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_max_align_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_null.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_nullptr_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_offsetof.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_ptrdiff_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_size_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_wchar_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/sanitizer/tsan_interface.h
+ /usr/lib/llvm-18/lib/clang/18/include/stdarg.h
+ /usr/lib/llvm-18/lib/clang/18/include/stddef.h
+ /usr/lib/llvm-18/lib/clang/18/include/stdint.h
 
 _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/View.cpp.o
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/src/SFML/Graphics/View.cpp
@@ -5753,8 +5955,6 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/View.cpp.o
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/include/SFML/System/Angle.inl
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/include/SFML/System/Vector2.hpp
  /home/gabriel/Documents/c++ projects/SFML projects/Colector/build/_deps/sfml-src/include/SFML/System/Vector2.inl
- /usr/include/alloca.h
- /usr/include/assert.h
  /usr/include/c++/13/array
  /usr/include/c++/13/bit
  /usr/include/c++/13/bits/concept_check.h
@@ -5810,6 +6010,11 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/View.cpp.o
  /usr/include/c++/13/tr1/special_function_util.h
  /usr/include/c++/13/type_traits
  /usr/include/c++/13/typeinfo
+ /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/cpu_defines.h
+ /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h
+ /usr/include/alloca.h
+ /usr/include/assert.h
  /usr/include/endian.h
  /usr/include/features-time64.h
  /usr/include/features.h
@@ -5859,13 +6064,17 @@ _deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/View.cpp.o
  /usr/include/x86_64-linux-gnu/bits/waitflags.h
  /usr/include/x86_64-linux-gnu/bits/waitstatus.h
  /usr/include/x86_64-linux-gnu/bits/wordsize.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/cpu_defines.h
- /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h
  /usr/include/x86_64-linux-gnu/gnu/stubs-64.h
  /usr/include/x86_64-linux-gnu/gnu/stubs.h
  /usr/include/x86_64-linux-gnu/sys/cdefs.h
  /usr/include/x86_64-linux-gnu/sys/select.h
  /usr/include/x86_64-linux-gnu/sys/types.h
- /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_max_align_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_null.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_nullptr_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_offsetof.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_ptrdiff_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_size_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/__stddef_wchar_t.h
+ /usr/lib/llvm-18/lib/clang/18/include/stddef.h
 

@@ -487,35 +487,35 @@
 				{
 					"directoryIndex" : 8,
 					"id" : "sfml-audio::@a153e5727587c53fce98",
-					"jsonFile" : "target-sfml-audio-ffae0041fd060a7aee2e.json",
+					"jsonFile" : "target-sfml-audio-93a9fe94ed44924ae927.json",
 					"name" : "sfml-audio",
 					"projectIndex" : 1
 				},
 				{
 					"directoryIndex" : 6,
 					"id" : "sfml-graphics::@98af38147d5fa7e70f61",
-					"jsonFile" : "target-sfml-graphics-48999a00136aff38a582.json",
+					"jsonFile" : "target-sfml-graphics-4d48f80bdc151dbc82cf.json",
 					"name" : "sfml-graphics",
 					"projectIndex" : 1
 				},
 				{
 					"directoryIndex" : 5,
 					"id" : "sfml-network::@d7f79968b2699e7782cb",
-					"jsonFile" : "target-sfml-network-3e7053cb0bf6fd23edec.json",
+					"jsonFile" : "target-sfml-network-cfa53e94b58454371a14.json",
 					"name" : "sfml-network",
 					"projectIndex" : 1
 				},
 				{
 					"directoryIndex" : 3,
 					"id" : "sfml-system::@8cb1db2982443611e568",
-					"jsonFile" : "target-sfml-system-fb3104b9d798f9e3d4b0.json",
+					"jsonFile" : "target-sfml-system-0692fd7ef1c52e0141a5.json",
 					"name" : "sfml-system",
 					"projectIndex" : 1
 				},
 				{
 					"directoryIndex" : 4,
 					"id" : "sfml-window::@5730451e331e3690ae65",
-					"jsonFile" : "target-sfml-window-8eadf1b929c16f773e73.json",
+					"jsonFile" : "target-sfml-window-f87a758f4e8e0c8dc71b.json",
 					"name" : "sfml-window",
 					"projectIndex" : 1
 				}

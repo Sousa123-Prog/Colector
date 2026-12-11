@@ -4,12 +4,12 @@
 
 std::random_device rd;
 std::mt19937 gen(rd());                   
-std::uniform_int_distribution<int> dist(1, 600); 
+std::uniform_int_distribution<int> dist(1, 500); 
 
 float x = dist(gen);
 float y = dist(gen);
 
-Coin::Coin() : coin({10, 10}) {
+Coin::Coin() : coin({20, 20}) {
     coin.setFillColor(sf::Color::Yellow);
 }
 
