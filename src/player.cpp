@@ -5,9 +5,10 @@
 #include <SFML/Window/Keyboard.hpp>
 #include <algorithm>
 
-Player::Player() : player({30.f, 30.f}) {
-    player.setFillColor(sf::Color::Red);
+Player::Player() :  player(texture), texture("/home/gabriel/Documents/c++ projects/SFML projects/Colector/assets/player.png") {
     player.setPosition({30, 30});
+    auto bounds = player.getGlobalBounds();
+    player.setScale({45.f / bounds.size.x, 45.f / bounds.size.y});
 }
 
 void Player::draw(sf::RenderWindow& window) {
@@ -16,7 +17,7 @@ void Player::draw(sf::RenderWindow& window) {
 
 void Player::update(const float &deltaTime, sf::Vector2f &direction, const float speed, sf::RenderWindow &window) {
     direction = sf::Vector2f(0, 0);
-    sf::Vector2f pSize = player.getSize();
+    sf::Vector2f pSize = player.getScale();
     sf::Vector2u wSize = window.getSize();
 
     if(sf::Keyboard::isKeyPressed(sf::Keyboard::Key::W)) {

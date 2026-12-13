@@ -2,6 +2,7 @@
 
 #include <SFML/Graphics/RectangleShape.hpp>
 #include <SFML/Graphics/RenderWindow.hpp>
+#include <SFML/Graphics.hpp>
 
 class Player {
 public:
@@ -11,5 +12,6 @@ public:
     void camera(sf::View &camera, sf::RenderWindow &window);
 private:
     friend class Game;
-    sf::RectangleShape player;
+    const sf::Texture texture;
+    sf::Sprite player;
 };

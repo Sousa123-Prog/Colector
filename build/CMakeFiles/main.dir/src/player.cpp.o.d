@@ -351,6 +351,47 @@ CMakeFiles/main.dir/src/player.cpp.o: \
   /usr/bin/../lib/gcc/x86_64-linux-gnu/13/../../../../include/c++/13/utility \
   /usr/bin/../lib/gcc/x86_64-linux-gnu/13/../../../../include/c++/13/bits/stl_relops.h \
   /home/gabriel/Documents/c++\ projects/SFML\ projects/Colector/build/_deps/sfml-src/include/SFML/System/Clock.hpp \
+  /home/gabriel/Documents/c++\ projects/SFML\ projects/Colector/build/_deps/sfml-src/include/SFML/Graphics.hpp \
+  /home/gabriel/Documents/c++\ projects/SFML\ projects/Colector/build/_deps/sfml-src/include/SFML/Graphics/CircleShape.hpp \
+  /home/gabriel/Documents/c++\ projects/SFML\ projects/Colector/build/_deps/sfml-src/include/SFML/Graphics/ConvexShape.hpp \
+  /home/gabriel/Documents/c++\ projects/SFML\ projects/Colector/build/_deps/sfml-src/include/SFML/Graphics/Font.hpp \
+  /home/gabriel/Documents/c++\ projects/SFML\ projects/Colector/build/_deps/sfml-src/include/SFML/Graphics/Glyph.hpp \
+  /home/gabriel/Documents/c++\ projects/SFML\ projects/Colector/build/_deps/sfml-src/include/SFML/Graphics/Texture.hpp \
+  /usr/bin/../lib/gcc/x86_64-linux-gnu/13/../../../../include/c++/13/filesystem \
+  /usr/bin/../lib/gcc/x86_64-linux-gnu/13/../../../../include/c++/13/bits/fs_fwd.h \
+  /usr/bin/../lib/gcc/x86_64-linux-gnu/13/../../../../include/c++/13/bits/fs_path.h \
+  /usr/bin/../lib/gcc/x86_64-linux-gnu/13/../../../../include/c++/13/codecvt \
+  /usr/bin/../lib/gcc/x86_64-linux-gnu/13/../../../../include/c++/13/bits/fs_dir.h \
+  /usr/bin/../lib/gcc/x86_64-linux-gnu/13/../../../../include/c++/13/bits/fs_ops.h \
+  /usr/bin/../lib/gcc/x86_64-linux-gnu/13/../../../../include/c++/13/unordered_map \
+  /usr/bin/../lib/gcc/x86_64-linux-gnu/13/../../../../include/c++/13/bits/unordered_map.h \
+  /usr/bin/../lib/gcc/x86_64-linux-gnu/13/../../../../include/c++/13/bits/hashtable.h \
+  /usr/bin/../lib/gcc/x86_64-linux-gnu/13/../../../../include/c++/13/bits/hashtable_policy.h \
+  /usr/bin/../lib/gcc/x86_64-linux-gnu/13/../../../../include/c++/13/bits/node_handle.h \
+  /usr/bin/../lib/gcc/x86_64-linux-gnu/13/../../../../include/c++/13/bits/erase_if.h \
+  /home/gabriel/Documents/c++\ projects/SFML\ projects/Colector/build/_deps/sfml-src/include/SFML/Graphics/Image.hpp \
+  /home/gabriel/Documents/c++\ projects/SFML\ projects/Colector/build/_deps/sfml-src/include/SFML/Graphics/RenderTexture.hpp \
+  /home/gabriel/Documents/c++\ projects/SFML\ projects/Colector/build/_deps/sfml-src/include/SFML/Graphics/Shader.hpp \
+  /home/gabriel/Documents/c++\ projects/SFML\ projects/Colector/build/_deps/sfml-src/include/SFML/Graphics/Glsl.hpp \
+  /home/gabriel/Documents/c++\ projects/SFML\ projects/Colector/build/_deps/sfml-src/include/SFML/Graphics/Glsl.inl \
+  /home/gabriel/Documents/c++\ projects/SFML\ projects/Colector/build/_deps/sfml-src/include/SFML/Graphics/Sprite.hpp \
+  /home/gabriel/Documents/c++\ projects/SFML\ projects/Colector/build/_deps/sfml-src/include/SFML/Graphics/Text.hpp \
+  /usr/bin/../lib/gcc/x86_64-linux-gnu/13/../../../../include/c++/13/functional \
+  /usr/bin/../lib/gcc/x86_64-linux-gnu/13/../../../../include/c++/13/bits/std_function.h \
+  /home/gabriel/Documents/c++\ projects/SFML\ projects/Colector/build/_deps/sfml-src/include/SFML/Graphics/VertexBuffer.hpp \
+  /home/gabriel/Documents/c++\ projects/SFML\ projects/Colector/build/_deps/sfml-src/include/SFML/Window.hpp \
+  /home/gabriel/Documents/c++\ projects/SFML\ projects/Colector/build/_deps/sfml-src/include/SFML/Window/Clipboard.hpp \
+  /home/gabriel/Documents/c++\ projects/SFML\ projects/Colector/build/_deps/sfml-src/include/SFML/Window/Context.hpp \
+  /home/gabriel/Documents/c++\ projects/SFML\ projects/Colector/build/_deps/sfml-src/include/SFML/Window/Cursor.hpp \
+  /home/gabriel/Documents/c++\ projects/SFML\ projects/Colector/build/_deps/sfml-src/include/SFML/Window/Touch.hpp \
+  /home/gabriel/Documents/c++\ projects/SFML\ projects/Colector/build/_deps/sfml-src/include/SFML/System.hpp \
+  /home/gabriel/Documents/c++\ projects/SFML\ projects/Colector/build/_deps/sfml-src/include/SFML/System/Exception.hpp \
+  /home/gabriel/Documents/c++\ projects/SFML\ projects/Colector/build/_deps/sfml-src/include/SFML/System/FileInputStream.hpp \
+  /home/gabriel/Documents/c++\ projects/SFML\ projects/Colector/build/_deps/sfml-src/include/SFML/System/InputStream.hpp \
+  /home/gabriel/Documents/c++\ projects/SFML\ projects/Colector/build/_deps/sfml-src/include/SFML/System/MemoryInputStream.hpp \
+  /home/gabriel/Documents/c++\ projects/SFML\ projects/Colector/build/_deps/sfml-src/include/SFML/System/Sleep.hpp \
+  /home/gabriel/Documents/c++\ projects/SFML\ projects/Colector/build/_deps/sfml-src/include/SFML/System/TimeoutWithPredicate.hpp \
+  /home/gabriel/Documents/c++\ projects/SFML\ projects/Colector/build/_deps/sfml-src/include/SFML/System/Version.hpp \
   /usr/bin/../lib/gcc/x86_64-linux-gnu/13/../../../../include/c++/13/algorithm \
   /usr/bin/../lib/gcc/x86_64-linux-gnu/13/../../../../include/c++/13/bits/ranges_algo.h \
   /usr/bin/../lib/gcc/x86_64-linux-gnu/13/../../../../include/c++/13/pstl/glue_algorithm_defs.h

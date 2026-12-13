@@ -1246,43 +1246,69 @@ CMakeFiles/main.dir/src/main.cpp.o: /home/gabriel/Documents/c++\ projects/SFML\ 
 
 CMakeFiles/main.dir/src/player.cpp.o: /home/gabriel/Documents/c++\ projects/SFML\ projects/Colector/src/player.cpp \
   _deps/sfml-src/include/SFML/Config.hpp \
+  _deps/sfml-src/include/SFML/Graphics.hpp \
   _deps/sfml-src/include/SFML/Graphics/BlendMode.hpp \
+  _deps/sfml-src/include/SFML/Graphics/CircleShape.hpp \
   _deps/sfml-src/include/SFML/Graphics/Color.hpp \
   _deps/sfml-src/include/SFML/Graphics/Color.inl \
+  _deps/sfml-src/include/SFML/Graphics/ConvexShape.hpp \
   _deps/sfml-src/include/SFML/Graphics/CoordinateType.hpp \
   _deps/sfml-src/include/SFML/Graphics/Drawable.hpp \
   _deps/sfml-src/include/SFML/Graphics/Export.hpp \
+  _deps/sfml-src/include/SFML/Graphics/Font.hpp \
+  _deps/sfml-src/include/SFML/Graphics/Glsl.hpp \
+  _deps/sfml-src/include/SFML/Graphics/Glsl.inl \
+  _deps/sfml-src/include/SFML/Graphics/Glyph.hpp \
+  _deps/sfml-src/include/SFML/Graphics/Image.hpp \
   _deps/sfml-src/include/SFML/Graphics/PrimitiveType.hpp \
   _deps/sfml-src/include/SFML/Graphics/Rect.hpp \
   _deps/sfml-src/include/SFML/Graphics/Rect.inl \
   _deps/sfml-src/include/SFML/Graphics/RectangleShape.hpp \
   _deps/sfml-src/include/SFML/Graphics/RenderStates.hpp \
   _deps/sfml-src/include/SFML/Graphics/RenderTarget.hpp \
+  _deps/sfml-src/include/SFML/Graphics/RenderTexture.hpp \
   _deps/sfml-src/include/SFML/Graphics/RenderWindow.hpp \
+  _deps/sfml-src/include/SFML/Graphics/Shader.hpp \
   _deps/sfml-src/include/SFML/Graphics/Shape.hpp \
+  _deps/sfml-src/include/SFML/Graphics/Sprite.hpp \
   _deps/sfml-src/include/SFML/Graphics/StencilMode.hpp \
+  _deps/sfml-src/include/SFML/Graphics/Text.hpp \
+  _deps/sfml-src/include/SFML/Graphics/Texture.hpp \
   _deps/sfml-src/include/SFML/Graphics/Transform.hpp \
   _deps/sfml-src/include/SFML/Graphics/Transform.inl \
   _deps/sfml-src/include/SFML/Graphics/Transformable.hpp \
   _deps/sfml-src/include/SFML/Graphics/Vertex.hpp \
   _deps/sfml-src/include/SFML/Graphics/VertexArray.hpp \
+  _deps/sfml-src/include/SFML/Graphics/VertexBuffer.hpp \
   _deps/sfml-src/include/SFML/Graphics/View.hpp \
+  _deps/sfml-src/include/SFML/System.hpp \
   _deps/sfml-src/include/SFML/System/Angle.hpp \
   _deps/sfml-src/include/SFML/System/Angle.inl \
   _deps/sfml-src/include/SFML/System/Clock.hpp \
   _deps/sfml-src/include/SFML/System/Err.hpp \
+  _deps/sfml-src/include/SFML/System/Exception.hpp \
   _deps/sfml-src/include/SFML/System/Export.hpp \
+  _deps/sfml-src/include/SFML/System/FileInputStream.hpp \
+  _deps/sfml-src/include/SFML/System/InputStream.hpp \
+  _deps/sfml-src/include/SFML/System/MemoryInputStream.hpp \
+  _deps/sfml-src/include/SFML/System/Sleep.hpp \
   _deps/sfml-src/include/SFML/System/String.hpp \
   _deps/sfml-src/include/SFML/System/String.inl \
   _deps/sfml-src/include/SFML/System/Time.hpp \
   _deps/sfml-src/include/SFML/System/Time.inl \
+  _deps/sfml-src/include/SFML/System/TimeoutWithPredicate.hpp \
   _deps/sfml-src/include/SFML/System/Utf.hpp \
   _deps/sfml-src/include/SFML/System/Utf.inl \
   _deps/sfml-src/include/SFML/System/Vector2.hpp \
   _deps/sfml-src/include/SFML/System/Vector2.inl \
   _deps/sfml-src/include/SFML/System/Vector3.hpp \
   _deps/sfml-src/include/SFML/System/Vector3.inl \
+  _deps/sfml-src/include/SFML/System/Version.hpp \
+  _deps/sfml-src/include/SFML/Window.hpp \
+  _deps/sfml-src/include/SFML/Window/Clipboard.hpp \
+  _deps/sfml-src/include/SFML/Window/Context.hpp \
   _deps/sfml-src/include/SFML/Window/ContextSettings.hpp \
+  _deps/sfml-src/include/SFML/Window/Cursor.hpp \
   _deps/sfml-src/include/SFML/Window/Event.hpp \
   _deps/sfml-src/include/SFML/Window/Event.inl \
   _deps/sfml-src/include/SFML/Window/Export.hpp \
@@ -1291,6 +1317,7 @@ CMakeFiles/main.dir/src/player.cpp.o: /home/gabriel/Documents/c++\ projects/SFML
   _deps/sfml-src/include/SFML/Window/Keyboard.hpp \
   _deps/sfml-src/include/SFML/Window/Mouse.hpp \
   _deps/sfml-src/include/SFML/Window/Sensor.hpp \
+  _deps/sfml-src/include/SFML/Window/Touch.hpp \
   _deps/sfml-src/include/SFML/Window/VideoMode.hpp \
   _deps/sfml-src/include/SFML/Window/Vulkan.hpp \
   _deps/sfml-src/include/SFML/Window/Window.hpp \
@@ -1326,12 +1353,19 @@ CMakeFiles/main.dir/src/player.cpp.o: /home/gabriel/Documents/c++\ projects/SFML
   /usr/include/c++/13/bits/cxxabi_forced.h \
   /usr/include/c++/13/bits/cxxabi_init_exception.h \
   /usr/include/c++/13/bits/enable_special_members.h \
+  /usr/include/c++/13/bits/erase_if.h \
   /usr/include/c++/13/bits/exception.h \
   /usr/include/c++/13/bits/exception_defines.h \
   /usr/include/c++/13/bits/exception_ptr.h \
+  /usr/include/c++/13/bits/fs_dir.h \
+  /usr/include/c++/13/bits/fs_fwd.h \
+  /usr/include/c++/13/bits/fs_ops.h \
+  /usr/include/c++/13/bits/fs_path.h \
   /usr/include/c++/13/bits/functexcept.h \
   /usr/include/c++/13/bits/functional_hash.h \
   /usr/include/c++/13/bits/hash_bytes.h \
+  /usr/include/c++/13/bits/hashtable.h \
+  /usr/include/c++/13/bits/hashtable_policy.h \
   /usr/include/c++/13/bits/invoke.h \
   /usr/include/c++/13/bits/ios_base.h \
   /usr/include/c++/13/bits/istream.tcc \
@@ -1350,6 +1384,7 @@ CMakeFiles/main.dir/src/player.cpp.o: /home/gabriel/Documents/c++\ projects/SFML
   /usr/include/c++/13/bits/move.h \
   /usr/include/c++/13/bits/nested_exception.h \
   /usr/include/c++/13/bits/new_allocator.h \
+  /usr/include/c++/13/bits/node_handle.h \
   /usr/include/c++/13/bits/ostream.tcc \
   /usr/include/c++/13/bits/ostream_insert.h \
   /usr/include/c++/13/bits/parse_numbers.h \
@@ -1372,6 +1407,7 @@ CMakeFiles/main.dir/src/player.cpp.o: /home/gabriel/Documents/c++\ projects/SFML
   /usr/include/c++/13/bits/specfun.h \
   /usr/include/c++/13/bits/sstream.tcc \
   /usr/include/c++/13/bits/std_abs.h \
+  /usr/include/c++/13/bits/std_function.h \
   /usr/include/c++/13/bits/std_mutex.h \
   /usr/include/c++/13/bits/stl_algo.h \
   /usr/include/c++/13/bits/stl_algobase.h \
@@ -1395,6 +1431,7 @@ CMakeFiles/main.dir/src/player.cpp.o: /home/gabriel/Documents/c++\ projects/SFML
   /usr/include/c++/13/bits/stringfwd.h \
   /usr/include/c++/13/bits/uniform_int_dist.h \
   /usr/include/c++/13/bits/unique_ptr.h \
+  /usr/include/c++/13/bits/unordered_map.h \
   /usr/include/c++/13/bits/uses_allocator.h \
   /usr/include/c++/13/bits/uses_allocator_args.h \
   /usr/include/c++/13/bits/utility.h \
@@ -1407,6 +1444,7 @@ CMakeFiles/main.dir/src/player.cpp.o: /home/gabriel/Documents/c++\ projects/SFML
   /usr/include/c++/13/climits \
   /usr/include/c++/13/clocale \
   /usr/include/c++/13/cmath \
+  /usr/include/c++/13/codecvt \
   /usr/include/c++/13/compare \
   /usr/include/c++/13/concepts \
   /usr/include/c++/13/cstddef \
@@ -1426,7 +1464,9 @@ CMakeFiles/main.dir/src/player.cpp.o: /home/gabriel/Documents/c++\ projects/SFML
   /usr/include/c++/13/ext/numeric_traits.h \
   /usr/include/c++/13/ext/string_conversions.h \
   /usr/include/c++/13/ext/type_traits.h \
+  /usr/include/c++/13/filesystem \
   /usr/include/c++/13/format \
+  /usr/include/c++/13/functional \
   /usr/include/c++/13/initializer_list \
   /usr/include/c++/13/iomanip \
   /usr/include/c++/13/ios \
@@ -1467,6 +1507,7 @@ CMakeFiles/main.dir/src/player.cpp.o: /home/gabriel/Documents/c++\ projects/SFML
   /usr/include/c++/13/tuple \
   /usr/include/c++/13/type_traits \
   /usr/include/c++/13/typeinfo \
+  /usr/include/c++/13/unordered_map \
   /usr/include/c++/13/utility \
   /usr/include/c++/13/variant \
   /usr/include/c++/13/vector \
